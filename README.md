@@ -68,7 +68,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [ChatGPT](https://chatgpt.com/) ([free plan](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; tool-specific limits apply |
-| [Claude](https://claude.ai/) | AI assistant for writing, analysis, and coding. | Free plan; limits apply |
+| [Claude](https://claude.ai/) ([pricing](https://claude.com/pricing)) | AI assistant for writing, analysis, and coding. | Free plan; usage limits apply |
 | [DeepSeek](https://chat.deepseek.com/) ([official app](https://www.deepseek.com/en/download/)) | AI chat and reasoning assistant. | Free access; availability may vary |
 | [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
 | [Microsoft Copilot](https://copilot.cloud.microsoft/) ([free access](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365)) | AI assistant integrated with Microsoft's services. | Free access; availability and limits vary |
@@ -98,16 +98,16 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [Consensus](https://consensus.app/) | Search and explore research papers. | Free tier; limits apply |
-| [Elicit](https://elicit.com/) | AI-assisted academic literature discovery and review. | Free tier; limits apply |
-| [NotebookLM](https://notebooklm.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; limits apply |
+| [Consensus](https://consensus.app/) ([free plan details](https://help.consensus.app/en/articles/10087865-subscription-plans)) | Search and explore research papers. | Free tier; research usage limits apply |
+| [Elicit](https://elicit.com/) ([pricing](https://elicit.com/pricing)) | AI-assisted academic literature discovery and review. | Free Basic plan; agent/report limits apply |
+| [Gemini Notebook](https://notebook.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; usage limits apply |
 | [Semantic Scholar](https://www.semanticscholar.org/) | Search academic papers and research. | Free |
 
 ## ✍️ Writing & Productivity
 
 | Tool | What it does | Access |
 |---|---|---|
-| [DeepL Write](https://www.deepl.com/write) | Writing and phrasing suggestions. | Free access; limits may apply |
+| [DeepL Write](https://www.deepl.com/write) ([free terms](https://www.deepl.com/en/terms-of-use?tab=free)) | Writing and phrasing suggestions. | Free; up to 1,500 characters per request; free terms apply |
 | [Grammarly](https://www.grammarly.com/) | Writing feedback and proofreading assistance. | Free plan; some features paid |
 | [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free plan; limits apply |
 | [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
@@ -117,24 +117,24 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [ElevenLabs](https://elevenlabs.io/) ([pricing](https://elevenlabs.io/pricing)) | AI voice generation and audio tools. | Free plan; 10,000 monthly credits; limits apply |
-| [Suno](https://suno.com/) | AI music generation. | Free tier; terms and limits apply |
-| [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | Open source; local compute required |
+| [Suno](https://suno.com/) ([pricing](https://suno.com/pricing)) | AI music generation. | Free; 50 daily credits; no downloads or commercial rights |
+| [Whisper](https://github.com/openai/whisper) ([license](https://github.com/openai/whisper/blob/main/LICENSE)) | Open-source speech recognition model. | MIT; local compute required |
 
 ## 🧠 Open-Source & Local AI
 
 | Tool | What it does | Access |
 |---|---|---|
-| [LM Studio](https://lmstudio.ai/) | Discover and run local LLMs. | Free for personal use; check current terms |
+| [LM Studio](https://lmstudio.ai/) ([pricing and terms](https://lmstudio.ai/pricing)) | Discover and run local LLMs. | Free for home and work use; local compute required |
 | [Ollama](https://ollama.com/) ([source](https://github.com/ollama/ollama)) | Run supported language models locally. | MIT; model licenses vary |
-| [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | Open model code for text-to-image generation. | License-dependent |
+| [Stable Diffusion](https://github.com/CompVis/stable-diffusion) ([license](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE)) | Text-to-image model and research code. | CreativeML OpenRAIL-M; use restrictions apply |
 
 ## 🛠️ AI Model & Developer Platforms
 
 | Platform | What it does | Access |
 |---|---|---|
-| [Google AI Studio](https://aistudio.google.com/) | Prototype with Gemini models and developer tools. | Free tier; quotas apply |
-| [Hugging Face](https://huggingface.co/) | Model hosting, datasets, and machine-learning collaboration. | Free tier; limits apply |
-| [OpenRouter](https://openrouter.ai/) | Unified API access to multiple AI models. | Some free models; usage varies |
+| [Google AI Studio](https://aistudio.google.com/) ([Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)) | Prototype with Gemini models and developer tools. | Free tier for selected models; quotas and data terms apply |
+| [Hugging Face](https://huggingface.co/) ([pricing](https://huggingface.co/pricing)) | Model hosting, datasets, and machine-learning collaboration. | Free Hub access; hosted inference requires credits |
+| [OpenRouter](https://openrouter.ai/) ([pricing](https://openrouter.ai/pricing)) | Unified API access to multiple AI models. | Free models available; paid model usage is billed |
 | [Replicate](https://replicate.com/) | Run machine-learning models through an API. | Usage-based; check current pricing |
 
 ## 🏷️ Pricing labels
