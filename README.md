@@ -71,7 +71,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [Claude](https://claude.ai/) | AI assistant for writing, analysis, and coding. | Free plan; limits apply |
 | [DeepSeek](https://chat.deepseek.com/) | AI chat and reasoning assistant. | Free access; availability may vary |
 | [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
-| [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
+| [Microsoft Copilot](https://copilot.cloud.microsoft/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
 | [Mistral Vibe](https://mistral.ai/products/vibe/) | Mistral's AI chat assistant and agent for work and coding, formerly Le Chat. | Free plan; features and limits apply |
 | [Perplexity](https://www.perplexity.ai/) ([pricing](https://www.perplexity.ai/enterprise/pricing)) | Answer engine for web-assisted research. | Free plan; limits apply |
 
