@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Contribution guidelines
+    url: https://github.com/mhsupto7860/awesome-free-ai-tools/blob/main/CONTRIBUTING.md
+    about: Read the contribution rules before submitting a tool.
+  - name: Security vulnerability
+    url: https://github.com/mhsupto7860/awesome-free-ai-tools/security/advisories/new
+    about: Report repository security issues privately when GitHub private reporting is enabled.
+  - name: Support information
+    url: https://github.com/mhsupto7860/awesome-free-ai-tools/blob/main/SUPPORT.md
+    about: Find out what this project can and cannot support.
