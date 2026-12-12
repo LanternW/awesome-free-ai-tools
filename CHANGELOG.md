@@ -23,5 +23,6 @@ The project is in its initial public curation phase. Individual tool plans, limi
 - Added project governance, security, support, accessibility, and contribution guidance.
 - Added issue and pull-request templates, a roadmap, and this changelog.
 - Added automated Markdown linting and external link checking.
-- Tightened link-check exceptions to a documented list of provider endpoints that block automated clients; all other URLs retain strict HTTP 200–399 acceptance.
+- Tightened link-check exceptions to a documented list of provider endpoints that block automated clients, including Adobe and DeepL support pages; all other URLs retain strict HTTP 200–399 acceptance.
+- Updated Google AI Studio, Cursor, and Replit documentation links to their canonical destinations.
 - Improved README navigation, badges, category ordering, and duplicate handling.
