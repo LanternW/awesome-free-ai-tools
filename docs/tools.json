@@ -56,11 +56,83 @@
     "type": "Hosted"
   },
   {
+    "name": "Google AI Studio",
+    "category": "AI Model & Developer Platforms",
+    "description": "Prototype with Gemini models and developer tools.",
+    "access": "Free tier for selected models; quotas and data-use terms apply.",
+    "url": "https://aistudio.google.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Hugging Face",
+    "category": "AI Model & Developer Platforms",
+    "description": "Model hosting, datasets, and machine-learning collaboration.",
+    "access": "Free Hub access; hosted inference requires credits.",
+    "url": "https://huggingface.co/",
+    "type": "Hosted"
+  },
+  {
+    "name": "OpenRouter",
+    "category": "AI Model & Developer Platforms",
+    "description": "Unified API access to multiple AI models.",
+    "access": "Free models available; paid model usage is billed.",
+    "url": "https://openrouter.ai/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Replicate",
+    "category": "AI Model & Developer Platforms",
+    "description": "Run machine-learning models through an API.",
+    "access": "Usage-based; pay for model runtime or output.",
+    "url": "https://replicate.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "ElevenLabs",
+    "category": "Audio & Video",
+    "description": "AI voice generation and audio tools.",
+    "access": "Free plan; 10,000 monthly credits; feature limits apply.",
+    "url": "https://elevenlabs.io/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Suno",
+    "category": "Audio & Video",
+    "description": "AI music generation.",
+    "access": "Free; 50 daily credits; downloads and commercial rights are not included.",
+    "url": "https://suno.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Whisper",
+    "category": "Audio & Video",
+    "description": "Open-source speech recognition model.",
+    "access": "MIT; local compute required.",
+    "url": "https://github.com/openai/whisper",
+    "type": "Open source"
+  },
+  {
     "name": "Aider",
     "category": "Coding & Developer Tools",
     "description": "Open-source terminal pair programmer for cloud or local models.",
     "access": "Apache-2.0; model/API costs may apply.",
     "url": "https://aider.chat/",
+    "type": "Open source"
+  },
+  {
+    "name": "Cline",
+    "category": "Coding & Developer Tools",
+    "description": "Open-source coding agent available as an IDE extension, CLI assistant, and SDK.",
+    "access": "Apache-2.0; model/provider costs may apply.",
+    "url": "https://cline.bot/",
+    "type": "Open source"
+  },
+  {
+    "name": "Codex CLI",
+    "category": "Coding & Developer Tools",
+    "description": "Open-source terminal coding agent for software engineering tasks.",
+    "access": "Apache-2.0; model access requires an eligible plan or API billing.",
+    "url": "https://github.com/openai/codex",
     "type": "Open source"
   },
   {
@@ -72,12 +144,44 @@
     "type": "Hosted"
   },
   {
+    "name": "Gemini CLI",
+    "category": "Coding & Developer Tools",
+    "description": "Open-source terminal AI agent for coding and developer workflows.",
+    "access": "Apache-2.0; Gemini access and quotas depend on the selected sign-in or API route.",
+    "url": "https://github.com/google-gemini/gemini-cli",
+    "type": "Open source"
+  },
+  {
     "name": "GitHub Copilot",
     "category": "Coding & Developer Tools",
     "description": "AI coding assistance in supported development environments.",
     "access": "Free plan; monthly usage limits apply.",
     "url": "https://github.com/features/copilot/plans",
     "type": "Hosted"
+  },
+  {
+    "name": "Goose",
+    "category": "Coding & Developer Tools",
+    "description": "Extensible open-source AI agent that can install, execute, edit, and test with LLMs.",
+    "access": "Apache-2.0; model/provider costs may apply.",
+    "url": "https://github.com/aaif-goose/goose",
+    "type": "Open source"
+  },
+  {
+    "name": "OpenCode",
+    "category": "Coding & Developer Tools",
+    "description": "Open-source AI coding agent for terminal-based development.",
+    "access": "MIT; model/provider costs may apply.",
+    "url": "https://opencode.ai/",
+    "type": "Open source"
+  },
+  {
+    "name": "OpenHands",
+    "category": "Coding & Developer Tools",
+    "description": "Open-source AI-driven development platform with coding agents.",
+    "access": "MIT; model/provider and hosting costs may apply.",
+    "url": "https://github.com/OpenHands/OpenHands",
+    "type": "Open source"
   },
   {
     "name": "Replit",
@@ -126,6 +230,30 @@
     "access": "Free plan; monthly AI credits apply.",
     "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer",
     "type": "Hosted"
+  },
+  {
+    "name": "LM Studio",
+    "category": "Open-Source & Local AI",
+    "description": "Discover and run local large language models.",
+    "access": "Free for home and work use; local compute required.",
+    "url": "https://lmstudio.ai/",
+    "type": "Local"
+  },
+  {
+    "name": "Ollama",
+    "category": "Open-Source & Local AI",
+    "description": "Run supported language models locally.",
+    "access": "Ollama is MIT-licensed; individual model licenses vary.",
+    "url": "https://ollama.com/",
+    "type": "Open source"
+  },
+  {
+    "name": "Stable Diffusion",
+    "category": "Open-Source & Local AI",
+    "description": "Text-to-image model and research code.",
+    "access": "CreativeML OpenRAIL-M; use-based restrictions apply.",
+    "url": "https://github.com/CompVis/stable-diffusion",
+    "type": "Open source"
   },
   {
     "name": "Consensus",
@@ -189,86 +317,6 @@
     "description": "Paraphrasing and writing assistance.",
     "access": "Free; 125-word paraphrasing limit and feature restrictions.",
     "url": "https://quillbot.com/",
-    "type": "Hosted"
-  },
-  {
-    "name": "ElevenLabs",
-    "category": "Audio & Video",
-    "description": "AI voice generation and audio tools.",
-    "access": "Free plan; 10,000 monthly credits; feature limits apply.",
-    "url": "https://elevenlabs.io/",
-    "type": "Hosted"
-  },
-  {
-    "name": "Suno",
-    "category": "Audio & Video",
-    "description": "AI music generation.",
-    "access": "Free; 50 daily credits; downloads and commercial rights are not included.",
-    "url": "https://suno.com/",
-    "type": "Hosted"
-  },
-  {
-    "name": "Whisper",
-    "category": "Audio & Video",
-    "description": "Open-source speech recognition model.",
-    "access": "MIT; local compute required.",
-    "url": "https://github.com/openai/whisper",
-    "type": "Open source"
-  },
-  {
-    "name": "LM Studio",
-    "category": "Open-Source & Local AI",
-    "description": "Discover and run local large language models.",
-    "access": "Free for home and work use; local compute required.",
-    "url": "https://lmstudio.ai/",
-    "type": "Local"
-  },
-  {
-    "name": "Ollama",
-    "category": "Open-Source & Local AI",
-    "description": "Run supported language models locally.",
-    "access": "Ollama is MIT-licensed; individual model licenses vary.",
-    "url": "https://ollama.com/",
-    "type": "Open source"
-  },
-  {
-    "name": "Stable Diffusion",
-    "category": "Open-Source & Local AI",
-    "description": "Text-to-image model and research code.",
-    "access": "CreativeML OpenRAIL-M; use-based restrictions apply.",
-    "url": "https://github.com/CompVis/stable-diffusion",
-    "type": "Open source"
-  },
-  {
-    "name": "Google AI Studio",
-    "category": "AI Model & Developer Platforms",
-    "description": "Prototype with Gemini models and developer tools.",
-    "access": "Free tier for selected models; quotas and data-use terms apply.",
-    "url": "https://aistudio.google.com/",
-    "type": "Hosted"
-  },
-  {
-    "name": "Hugging Face",
-    "category": "AI Model & Developer Platforms",
-    "description": "Model hosting, datasets, and machine-learning collaboration.",
-    "access": "Free Hub access; hosted inference requires credits.",
-    "url": "https://huggingface.co/",
-    "type": "Hosted"
-  },
-  {
-    "name": "OpenRouter",
-    "category": "AI Model & Developer Platforms",
-    "description": "Unified API access to multiple AI models.",
-    "access": "Free models available; paid model usage is billed.",
-    "url": "https://openrouter.ai/",
-    "type": "Hosted"
-  },
-  {
-    "name": "Replicate",
-    "category": "AI Model & Developer Platforms",
-    "description": "Run machine-learning models through an API.",
-    "access": "Usage-based; pay for model runtime or output.",
-    "url": "https://replicate.com/",
     "type": "Hosted"
   }
 ]
