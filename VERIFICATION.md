@@ -47,3 +47,6 @@ The current directory is a curated starting point. Do not interpret the presence
 | Aider | [Official product site](https://aider.chat/); [official GitHub repository and license](https://github.com/Aider-AI/aider) | Terminal-based AI pair programmer; repository declares Apache-2.0. Model-provider/API charges may apply depending on the selected model. | 2026-12-12 |
 
 This is a single-entry check, not a claim that the full directory has been audited.
+
+| Mistral Vibe | [Official product page](https://mistral.ai/products/vibe/) | Provider states that Le Chat is now Vibe; a free plan is available with limited capabilities. | 2026-12-12 |
+| GitHub Copilot | [Official plans and pricing](https://github.com/features/copilot/plans) | A Free plan is listed; monthly completion and AI-usage limits apply. | 2026-12-12 |
