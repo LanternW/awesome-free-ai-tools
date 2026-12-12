@@ -17,11 +17,11 @@ concurrency:
 
 jobs:
   links:
-    name: Check external links
+    name: Link check
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Check links in Markdown
         uses: lycheeverse/lychee-action@v2
         # A small set of providers block automated clients with 403 responses, and
