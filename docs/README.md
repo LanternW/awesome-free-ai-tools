@@ -24,3 +24,21 @@ The website is plain HTML, CSS, and JavaScript. It requires no build step, packa
 ## Update directory data
 
 Edit `tools.json` when a listing changes, and update the corresponding README entry and `VERIFICATION.md` evidence in the same pull request. Access notes are not permanent guarantees.
+
+## Directory sections and offer data
+
+The website has three navigation sections:
+
+- **Free AI Tools** — the existing `tools.json` directory, including its search, category filter, and access-model filter.
+- **Student Offers & Discounts** — verified education pricing, student plans, and student-only benefits.
+- **Limited-Time Deals** — time-limited promotions and campaigns.
+
+Student and deal records live in `offers.json`. Keep the two arrays separate. Each published record must include:
+
+- `name`, `description`, and `benefit`
+- `eligibility` and `country` (use explicit wording such as “Not confirmed” when unknown)
+- `status` (for example, Active, Expiring soon, or Expired)
+- `verification` (ISO date, `YYYY-MM-DD`)
+- `source` (the official provider offer or terms URL)
+
+Add `expiry` when the provider publishes an end date. Do not invent discounts, eligibility, expiry dates, or country availability. Recheck active offers regularly and remove or mark expired offers promptly. A free plan is not automatically a student offer or a limited-time deal.
