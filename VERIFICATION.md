@@ -38,7 +38,7 @@ The link checker verifies whether a URL responds to an automated request. Some p
 
 ## Current directory status
 
-The current directory is a curated starting point. Do not interpret the presence of an entry or a generic access label as a dated, independently verified pricing or licensing certification. The project will add dated evidence as entries are reviewed.
+All 34 current README entries have an initial dated source check recorded below. This first pass checks official product, pricing, access, or license evidence as applicable; it is not a certification of product quality, privacy, safety, regional availability, or commercial suitability. Read each row's notes and re-check provider sources at least every 90 days.
 
 ## Initial verification log
 
