@@ -10,7 +10,7 @@ From the repository root, run:
 python3 -m http.server 8000 --directory docs
 ```
 
-Then open http://localhost:8000.
+Then open `http://localhost:8000`.
 
 ## Publish with GitHub Pages
 
