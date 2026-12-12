@@ -1,5 +1,108 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Discover useful AI tools, free tiers, and open-source alternatives in a curated directory."><meta name="theme-color" content="#101827"><meta property="og:title" content="Awesome Free AI Tools"><meta property="og:description" content="Discover. Compare. Create. A curated AI tools directory."><title>Awesome Free AI Tools — Discover & Compare</title><style>
-:root{color-scheme:dark;--bg:#0b1120;--panel:#121c2e;--line:#26364e;--muted:#a8b6ca;--text:#f2f6fc;--accent:#67d4ff}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#19264a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}a{color:var(--accent)}.skip-link{position:absolute;left:-9999px;top:8px;background:var(--text);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:10}.skip-link:focus{left:12px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.hero{padding:64px 0 34px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.4rem,6vw,4.7rem);line-height:1.02;max-width:800px;margin:14px 0}.hero p{color:var(--muted);max-width:720px;font-size:1.1rem}.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.stat{border:1px solid var(--line);background:#101a2c;border-radius:12px;padding:10px 14px;color:var(--muted)}.stat strong{color:var(--text)}.controls{position:sticky;top:0;z-index:3;background:#0b1120ed;backdrop-filter:blur(12px);border-block:1px solid var(--line);padding:14px 0} .toolbar{display:grid;grid-template-columns:minmax(220px,1fr) 220px 180px auto;gap:10px}button{background:#182943;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px 16px;font:inherit;font-weight:650;cursor:pointer}button:hover{border-color:var(--accent)}button:disabled{opacity:.5;cursor:not-allowed}input,select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:13px;font:inherit}input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}.meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem;padding:18px 0}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding-bottom:50px}.card{background:linear-gradient(145deg,#142139,#101827);border:1px solid var(--line);border-radius:15px;padding:18px;display:flex;flex-direction:column;min-height:220px}.card h2{font-size:1.12rem;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 14px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.tag{font-size:.75rem;border:1px solid #334765;border-radius:999px;padding:3px 9px;color:#c6d8f2}.access{font-size:.86rem;color:#d7e3f4;margin-top:auto;padding:10px 0}.visit{font-weight:700;text-decoration:none}.empty{grid-column:1/-1;text-align:center;padding:50px;color:var(--muted);border:1px dashed var(--line);border-radius:14px}footer{border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);font-size:.9rem}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}@media(max-width:680px){.toolbar{grid-template-columns:1fr}.hero{padding-top:44px}.meta{flex-direction:column}}
-</style></head><body><a class="skip-link" href="#directory">Skip to directory</a><header class="wrap hero"><div class="eyebrow">Community-curated · Open source</div><h1>Awesome Free AI Tools</h1><p>Discover. Compare. Create. Explore useful AI tools, free tiers, and open-source alternatives—with honest access notes, not “100% free” promises.</p><div class="stats"><div class="stat"><strong id="total">—</strong> curated tools</div><div class="stat"><strong id="category-total">—</strong> categories</div><div class="stat">Contributions welcome</div></div></header><section class="controls"><div class="wrap toolbar"><input id="search" type="search" placeholder="Search tools, use cases, or keywords…" aria-label="Search tools"><select id="category" aria-label="Filter by category"><option value="">All categories</option></select><select id="type" aria-label="Filter by access model"><option value="">All access models</option><option>Hosted</option><option>Open source</option><option>Local</option></select><button id="reset" type="button">Reset filters</button></div></section><main class="wrap" id="directory" tabindex="-1"><div class="meta"><span id="count" role="status" aria-live="polite" aria-atomic="true">Loading directory…</span><span>Always verify current pricing and terms with the provider.</span></div><section class="grid" id="grid" aria-label="AI tools directory"></section></main><footer><div class="wrap">Independent, community-curated directory. Free plans and quotas can change. Check provider terms before use. <a href="https://github.com/mhsupto7860/awesome-free-ai-tools">View project on GitHub</a> · <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/blob/main/CONTRIBUTING.md">Contribute</a></div></footer><script>
-const search=document.querySelector('#search'),category=document.querySelector('#category'),type=document.querySelector('#type'),reset=document.querySelector('#reset'),grid=document.querySelector('#grid'),count=document.querySelector('#count');let tools=[];function render(){const q=search.value.trim().toLowerCase();const filtered=tools.filter(t=>(!category.value||t.category===category.value)&&(!type.value||t.type===type.value)&&(!q||[t.name,t.category,t.description,t.access,t.type].join(' ').toLowerCase().includes(q)));count.textContent=filtered.length+' of '+tools.length+' tools';grid.replaceChildren();if(!filtered.length){const e=document.createElement('div');e.className='empty';e.textContent='No matching tools. Try a different search or filter.';grid.append(e);return;}for(const t of filtered){const c=document.createElement('article');c.className='card';const tags=document.createElement('div');tags.className='tags';for(const label of [t.category,t.type]){const s=document.createElement('span');s.className='tag';s.textContent=label;tags.append(s)}const h=document.createElement('h2');h.textContent=t.name;const p=document.createElement('p');p.textContent=t.description;const atext=document.createElement('div');atext.className='access';atext.textContent='Access: '+t.access;const a=document.createElement('a');a.className='visit';a.href=t.url;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Visit official site ↗';c.append(tags,h,p,atext,a);grid.append(c)}}reset.addEventListener('click',()=>{search.value='';category.value='';type.value='';render();search.focus()});fetch('./tools.json').then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(d=>{if(!Array.isArray(d)||!d.every(t=>t&&typeof t.name==='string'&&typeof t.category==='string'&&typeof t.description==='string'&&typeof t.access==='string'&&typeof t.url==='string'&&typeof t.type==='string'))throw Error('Invalid directory data');tools=d;document.querySelector('#total').textContent=tools.length;document.querySelector('#category-total').textContent=new Set(tools.map(t=>t.category)).size;[...new Set(tools.map(t=>t.category))].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c+' ('+tools.filter(t=>t.category===c).length+')';category.append(o)});search.addEventListener('input',render);category.addEventListener('change',render);type.addEventListener('change',render);render()}).catch(()=>{count.textContent='Directory data could not be loaded. Please try again later or use the GitHub README.';grid.replaceChildren();const e=document.createElement('div');e.className='empty';e.textContent='The directory is temporarily unavailable. Please use the README link above.';grid.append(e)});
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Discover free AI tools, verified student offers, and limited-time AI deals.">
+<meta name="theme-color" content="#101827">
+<meta property="og:title" content="Awesome Free AI Tools">
+<meta property="og:description" content="Discover free AI tools, student benefits, and limited-time deals.">
+<title>Awesome Free AI Tools — Discover & Save</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1120;--panel:#121c2e;--line:#26364e;--muted:#a8b6ca;--text:#f2f6fc;--accent:#67d4ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#19264a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--accent)}.skip-link{position:absolute;left:-9999px;top:8px;background:var(--text);color:var(--bg);padding:10px 14px;border-radius:8px;z-index:10}.skip-link:focus{left:12px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}.hero{padding:56px 0 30px}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:clamp(2.3rem,6vw,4.4rem);line-height:1.02;max-width:850px;margin:14px 0}.hero p{color:var(--muted);max-width:760px;font-size:1.08rem}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.stat{border:1px solid var(--line);background:#101a2c;border-radius:12px;padding:10px 14px;color:var(--muted)}.stat strong{color:var(--text)}
+.tabs{display:flex;gap:9px;flex-wrap:wrap;padding:0 0 16px}.tab{background:#121c2e;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}.tab[aria-selected=true]{background:#17334b;border-color:var(--accent);color:#fff}
+.controls{position:sticky;top:0;z-index:3;background:#0b1120ed;backdrop-filter:blur(12px);border-block:1px solid var(--line);padding:14px 0}.toolbar{display:grid;grid-template-columns:minmax(220px,1fr) 220px 180px auto;gap:10px}
+button{background:#182943;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px 16px;font:inherit;font-weight:650;cursor:pointer}button:hover{border-color:var(--accent)}
+input,select{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:13px;font:inherit}
+.meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.9rem;padding:18px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;padding-bottom:50px}
+.card{background:linear-gradient(145deg,#142139,#101827);border:1px solid var(--line);border-radius:15px;padding:18px;display:flex;flex-direction:column;min-height:220px}
+.card h2{font-size:1.12rem;margin:0 0 8px}.card p{color:var(--muted);margin:0 0 14px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-size:.75rem;border:1px solid #334765;border-radius:999px;padding:3px 9px;color:#c6d8f2}.access{font-size:.86rem;color:#d7e3f4;margin-top:auto;padding:10px 0}
+.visit{font-weight:700;text-decoration:none;margin-top:8px}.empty{grid-column:1/-1;text-align:center;padding:50px 24px;color:var(--muted);border:1px dashed var(--line);border-radius:14px}
+.note{border:1px solid var(--line);border-radius:12px;padding:14px;color:var(--muted);margin:0 0 20px}footer{border-top:1px solid var(--line);padding:24px 0 42px;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:680px){.toolbar{grid-template-columns:1fr}.hero{padding-top:40px}.meta{flex-direction:column}.tab{flex:1 1 100%}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#directory">Skip to directory</a>
+<header class="wrap hero">
+<div class="eyebrow">Community-curated · Independent directory</div>
+<h1>Awesome Free AI Tools</h1>
+<p>Discover useful AI tools, student benefits, and limited-time deals. Compare access clearly and always check the provider's official terms.</p>
+<div class="stats"><div class="stat"><strong id="total">—</strong> free AI tools</div><div class="stat"><strong id="student-total">—</strong> student offers</div><div class="stat"><strong id="deal-total">—</strong> limited-time deals</div></div>
+</header>
+<main class="wrap" id="directory" tabindex="-1">
+<nav class="tabs" aria-label="Directory sections">
+<button class="tab" type="button" data-tab="tools" aria-selected="true">✨ Free AI Tools</button>
+<button class="tab" type="button" data-tab="students" aria-selected="false">🎓 Student Offers &amp; Discounts</button>
+<button class="tab" type="button" data-tab="deals" aria-selected="false">🔥 Limited-Time Deals</button>
+</nav>
+<section class="controls" aria-label="Directory filters">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Search tools, offers, or keywords…" aria-label="Search current section">
+<select id="category" aria-label="Filter tools by category"><option value="">All categories</option></select>
+<select id="type" aria-label="Filter tools by access model"><option value="">All access models</option><option>Hosted</option><option>Open source</option><option>Local</option></select>
+<button id="reset" type="button">Reset filters</button>
+</div>
+</section>
+<div class="meta"><span id="count" role="status" aria-live="polite" aria-atomic="true">Loading directory…</span><span id="guidance">Always verify current pricing and terms with the provider.</span></div>
+<p class="note" id="section-note">Free plans, quotas, and features can change. Open-source software may still require paid model access or computing resources.</p>
+<section class="grid" id="grid" aria-label="Directory listings"></section>
+</main>
+<footer><div class="wrap">Independent, community-curated directory. Offers are not endorsements. Verify eligibility, regional availability, pricing, and expiry with the provider before purchase. <a href="https://github.com/mhsupto7860/awesome-free-ai-tools">View project on GitHub</a> · <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/blob/main/CONTRIBUTING.md">Contribute</a></div></footer>
+<script>
+const $=s=>document.querySelector(s),search=$('#search'),category=$('#category'),type=$('#type'),reset=$('#reset'),grid=$('#grid'),count=$('#count');
+let tools=[],offers={studentOffers:[],limitedTimeDeals:[]},tab='tools';
+const tabs=[...document.querySelectorAll('[data-tab]')];
+function empty(message){const e=document.createElement('div');e.className='empty';e.textContent=message;grid.append(e)}
+function link(url,label){if(!url)return;const a=document.createElement('a');a.className='visit';a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;return a}
+function card({name,category:cat,description,access,type:kind,url,status,country,eligibility,benefit,verification,expiry,source},isOffer=false){
+ const c=document.createElement('article');c.className='card';const tags=document.createElement('div');tags.className='tags';
+ for(const label of [cat,kind,status,country].filter(Boolean)){const s=document.createElement('span');s.className='tag';s.textContent=label;tags.append(s)}
+ const h=document.createElement('h2');h.textContent=name;const p=document.createElement('p');p.textContent=description||benefit||'';
+ c.append(tags,h,p);
+ if(isOffer){for(const [label,value] of [['Benefit',benefit],['Eligibility',eligibility],['Country/region',country],['Offer expiry',expiry],['Last verified',verification]]){
+ if(value){const row=document.createElement('div');row.className='access';row.textContent=label+': '+value;c.append(row)}
+ }}else{const a=document.createElement('div');a.className='access';a.textContent='Access: '+access;c.append(a)}
+ const a=link(source||url,isOffer?'View official offer ↗':'Visit official site ↗');if(a)c.append(a);grid.append(c)
+}
+function render(){
+ grid.replaceChildren();const q=search.value.trim().toLowerCase();
+ category.hidden=tab!=='tools';type.hidden=tab!=='tools';
+ if(tab==='tools'){
+ const filtered=tools.filter(t=>(!category.value||t.category===category.value)&&(!type.value||t.type===type.value)&&(!q||[t.name,t.category,t.description,t.access,t.type].join(' ').toLowerCase().includes(q)));
+ count.textContent=filtered.length+' of '+tools.length+' tools';if(!filtered.length)empty('No matching tools. Try a different search or filter.');else filtered.forEach(t=>card(t));
+ $('#guidance').textContent='Always verify current pricing and terms with the provider.';
+ $('#section-note').textContent='Free plans, quotas, and features can change. Open-source software may still require paid model access or computing resources.';
+ }else{
+ const key=tab==='students'?'studentOffers':'limitedTimeDeals',title=tab==='students'?'student offers':'limited-time deals';
+ const rows=offers[key].filter(o=>!q||[o.name,o.description,o.benefit,o.eligibility,o.country,o.status].join(' ').toLowerCase().includes(q));
+ count.textContent=rows.length+' verified '+title+' listed';
+ if(!rows.length)empty(tab==='students'?'No verified student offers are listed yet. Check back after an offer has been reviewed against its official source.':'No verified limited-time deals are listed yet. New deals will appear after their terms and expiry dates are checked.');
+ else rows.forEach(o=>card(o,true));
+ $('#guidance').textContent='Only offers with an official source and a recent verification date should be listed.';
+ $('#section-note').textContent='Offers may be country-specific and can expire or change without notice. Confirm eligibility and final price on the provider website before purchasing.';
+ }
+}
+function switchTab(next){tab=next;tabs.forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));search.value='';category.value='';type.value='';render()}
+tabs.forEach(b=>b.addEventListener('click',()=>switchTab(b.dataset.tab)));
+reset.addEventListener('click',()=>{search.value='';category.value='';type.value='';render();search.focus()});
+Promise.all([fetch('./tools.json').then(r=>{if(!r.ok)throw Error('tools '+r.status);return r.json()}),fetch('./offers.json').then(r=>{if(!r.ok)throw Error('offers '+r.status);return r.json()})])
+.then(([t,o])=>{
+ if(!Array.isArray(t)||!t.every(x=>x&&['name','category','description','access','url','type'].every(k=>typeof x[k]==='string')))throw Error('Invalid tool directory data');
+ if(!o||!Array.isArray(o.studentOffers)||!Array.isArray(o.limitedTimeDeals))throw Error('Invalid offers data');
+ const validOffer=x=>x&&['name','description','benefit','eligibility','country','status','verification','source'].every(k=>typeof x[k]==='string');
+ if(!o.studentOffers.every(validOffer)||!o.limitedTimeDeals.every(validOffer))throw Error('Invalid offer record');
+ tools=t;offers=o;$('#total').textContent=tools.length;$('#student-total').textContent=offers.studentOffers.length;$('#deal-total').textContent=offers.limitedTimeDeals.length;
+ [...new Set(tools.map(x=>x.category))].sort().forEach(c=>{const option=document.createElement('option');option.value=c;option.textContent=c+' ('+tools.filter(x=>x.category===c).length+')';category.append(option)});
+ search.addEventListener('input',render);category.addEventListener('change',render);type.addEventListener('change',render);render();
+}).catch(()=>{count.textContent='Directory data could not be loaded. Please try again later or use the GitHub README.';grid.replaceChildren();empty('The directory data is temporarily unavailable. Please use the README link above.')});
+</script>
+</body></html>
