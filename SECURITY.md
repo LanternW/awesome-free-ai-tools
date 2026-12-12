@@ -9,6 +9,7 @@ This repository is a curated directory of third-party AI tools. It does not oper
 If you discover a security issue in this repository itself (for example, a malicious link, compromised workflow, or unsafe contribution process), please do not publish exploit details in a public issue.
 
 Use GitHub's **Report a vulnerability** feature on this repository, if available. Include:
+
 - A clear description and affected file or workflow.
 - The potential impact.
 - Reproduction steps or evidence, avoiding unnecessary exposure of private data.
