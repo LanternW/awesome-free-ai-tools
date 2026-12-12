@@ -1,0 +1,41 @@
+# Entry Verification Policy
+
+This project aims to be useful and trustworthy, not merely large. A working link does not prove that a tool is free, safe, open source, or suitable for a particular use.
+
+## What maintainers should check
+
+Before marking an entry as reviewed, check the provider's own sources:
+
+1. **Identity and official URL:** confirm that the link belongs to the actual product or its official source repository.
+2. **What it does:** confirm the description against the product's current documentation or official feature page.
+3. **Access and pricing:** inspect the official pricing or plan page. Record whether access is free, freemium, trial-only, paid, or usage-based. Note material quotas, credits, regional restrictions, and payment-card requirements when clear.
+4. **License:** for software or model weights described as open source, link to the official repository and inspect its license. Do not infer a license from a product label or marketing copy.
+5. **Availability:** check whether sign-up or access is restricted by region, waitlist, platform, or account type when that materially affects readers.
+6. **Privacy and terms:** do not imply that a tool is private, secure, or suitable for sensitive data unless official documentation supports that claim.
+
+## Evidence and review dates
+
+For every reviewed entry, keep a source trail in the pull request or issue:
+
+- Official product / documentation URL
+- Official pricing or plan URL, if applicable
+- Official source repository and license URL, if applicable
+- Date checked (YYYY-MM-DD)
+- Reviewer’s short note about important limits or uncertainty
+
+If a fact cannot be confirmed, use cautious wording such as **"Check current pricing"**, **"License not verified"**, or **"Availability varies"**. Do not guess.
+
+## Review cadence
+
+- Re-check pricing and access labels at least every 90 days.
+- Re-check entries sooner when a provider announces a plan, product, or licensing change.
+- Review reported broken links promptly.
+- Remove or clearly mark discontinued products rather than silently leaving stale claims.
+
+## What automated checks do not prove
+
+The link checker verifies whether a URL responds to an automated request. Some providers block automated clients, and a passing response does not establish that the page is current or that the product works. Markdown lint checks formatting only. Human review of official sources remains necessary.
+
+## Current directory status
+
+The current directory is a curated starting point. Do not interpret the presence of an entry or a generic access label as a dated, independently verified pricing or licensing certification. The project will add dated evidence as entries are reviewed.
