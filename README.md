@@ -139,7 +139,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 ## 🏷️ Pricing labels
 
-Access labels are editorial snapshots, not guarantees. We distinguish a hosted free tier from open-source software because they are not the same thing. Existing entries should be treated as provisional until their official product, pricing, and license details have been checked and recorded. See the [verification policy](VERIFICATION.md).
+Access labels are editorial snapshots, not guarantees. We distinguish a hosted free tier from open-source software because they are not the same thing. All 34 current entries have an initial dated source check recorded in the [verification log](VERIFICATION.md). These checks are point-in-time snapshots, not permanent guarantees.
 
 We use practical labels rather than promising that a service is permanently free:
 
@@ -170,6 +170,7 @@ This project uses a lightweight, transparent contribution process:
 
 - [Governance](GOVERNANCE.md) explains maintainer roles and editorial decisions.
 - [Roadmap](ROADMAP.md) shows project priorities and quality gates.
+- [Verification policy](VERIFICATION.md) records official sources, dated access checks, and the review cadence.
 - [Changelog](CHANGELOG.md) records notable curation and process changes.
 - [Accessibility](ACCESSIBILITY.md) explains how we make this directory easier to use.
 - [Security policy](SECURITY.md) explains how to report repository vulnerabilities.
