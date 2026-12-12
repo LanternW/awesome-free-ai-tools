@@ -38,7 +38,7 @@ The link checker verifies whether a URL responds to an automated request. Some p
 
 ## Current directory status
 
-All 34 current README entries have an initial dated source check recorded below. This first pass checks official product, pricing, access, or license evidence as applicable; it is not a certification of product quality, privacy, safety, regional availability, or commercial suitability. Read each row's notes and re-check provider sources at least every 90 days.
+The initial 34 README entries have dated source checks recorded below. Six coding-agent additions were checked against their official repositories and license metadata on 2026-12-12; their evidence is recorded below. This first pass checks official product, pricing, access, or license evidence as applicable; it is not a certification of product quality, privacy, safety, regional availability, or commercial suitability. Read each row's notes and re-check provider sources at least every 90 days.
 
 ## Initial verification log
 
@@ -78,5 +78,11 @@ All 34 current README entries have an initial dated source check recorded below.
 | Cursor | [Official models and pricing documentation](https://docs.grok.com/build/agents-window/models-and-pricing) | Free plan includes limited Agent and Chat usage; current plans are bundled with the broader Grok/X subscription offering. | 2026-12-12 |
 | QuillBot | [Official Premium page](https://quillbot.com/premium) | Free plan includes paraphrasing up to 125 words, two modes, basic grammar, and limited usage of other features. | 2026-12-12 |
 | Replicate | [Official pricing](https://replicate.com/pricing) | Usage-based billing; model runs are billed by runtime or input/output depending on model. | 2026-12-12 |
+| Cline | [Official source repository](https://github.com/cline/cline) | Repository declares Apache-2.0. Model/provider costs may apply. | 2026-12-12 |
+| Codex CLI | [Official source repository](https://github.com/openai/codex) | Repository declares Apache-2.0. Model access requires an eligible plan or API billing. | 2026-12-12 |
+| Gemini CLI | [Official source repository](https://github.com/google-gemini/gemini-cli) | Repository declares Apache-2.0. Gemini access and quotas depend on the selected sign-in or API route. | 2026-12-12 |
+| Goose | [Official source repository](https://github.com/aaif-goose/goose) | Repository declares Apache-2.0. Model/provider costs may apply. | 2026-12-12 |
+| OpenCode | [Official source repository](https://github.com/anomalyco/opencode) | Repository declares MIT. Model/provider costs may apply. | 2026-12-12 |
+| OpenHands | [Official source repository](https://github.com/OpenHands/OpenHands) | Repository declares MIT. Model/provider and hosting costs may apply. | 2026-12-12 |
 
-All 34 current README entries have an initial dated check recorded above. These are point-in-time snapshots, not permanent guarantees; re-check the official sources at least every 90 days.
+All 40 current README entries have an initial dated check recorded above. The six coding-agent additions have source and license checks; pricing and hosted model access may still vary. These are point-in-time snapshots, not permanent guarantees; re-check the official sources at least every 90 days.
