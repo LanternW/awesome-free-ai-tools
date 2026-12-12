@@ -8,6 +8,8 @@ The project is currently in its initial public curation phase. Individual tool p
 
 ### Changed
 
+- Updated NotebookLM to its current name, Gemini Notebook, following Google's official July 2026 rebrand.
+- Added current official access, pricing, and licensing details for Claude, Consensus, Elicit, DeepL Write, Suno, LM Studio, Whisper, Stable Diffusion, Google AI Studio, Hugging Face, and OpenRouter.
 - Clarified the limited eligibility of Ideogram's free credits and disclosed that Leonardo AI free-plan creations are public by default.
 - Added official free-plan/pricing evidence links for ChatGPT, Microsoft Copilot, Adobe Firefly, and Canva; clarified the limited free allowances.
 - Narrowed link-check exceptions to a documented list of provider endpoints that block automated clients; all other URLs retain strict 200–399 acceptance.
