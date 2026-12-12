@@ -72,7 +72,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [DeepSeek](https://chat.deepseek.com/) | AI chat and reasoning assistant. | Free access; availability may vary |
 | [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
 | [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
-| [Mistral Le Chat](https://chat.mistral.ai/) | Conversational assistant from Mistral AI. | Free access; limits apply |
+| [Mistral Vibe](https://mistral.ai/products/vibe/) | Mistral's AI chat assistant and agent for work and coding, formerly Le Chat. | Free plan; features and limits apply |
 | [Perplexity](https://www.perplexity.ai/) | Answer engine for web-assisted research. | Free plan; limits apply |
 
 ## 💻 Coding & Developer Tools
@@ -81,7 +81,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 |---|---|---|
 | [Aider](https://aider.chat/) ([source](https://github.com/Aider-AI/aider)) | Open-source terminal pair programmer that works with cloud or local language models. | Apache-2.0; model/API costs may apply |
 | [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
-| [GitHub Copilot](https://github.com/features/copilot) | AI coding assistance in supported development environments. | Free tier; limits apply |
+| [GitHub Copilot](https://github.com/features/copilot/plans) | AI coding assistance in supported development environments. | Free plan; monthly usage limits apply |
 | [Replit](https://replit.com/) | Browser-based coding, collaboration, and app building. | Free tier; limits apply |
 
 ## 🎨 Image & Design
