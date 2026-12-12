@@ -13,7 +13,7 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [x] Add automated Markdown and link checks.
 - [x] Establish consistent categories and pricing labels.
 - [x] Publish an entry-verification policy with source evidence and review cadence.
-- [ ] Review every existing entry against its official product page and current access terms; record dated evidence as each entry is checked.
+- [x] Review every existing entry against its official product page and current access terms; record dated evidence for all 34 current entries in `VERIFICATION.md`.
 - [ ] Review GitHub Actions results and fix any remaining failures.
 
 ## Phase 2 — Better discovery
