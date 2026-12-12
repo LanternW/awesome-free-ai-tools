@@ -78,10 +78,10 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
+| [Aider](https://aider.chat/) | Open-source AI pair-programming tool that works in the terminal with cloud or local models. | Open source; model/API costs may apply |
 | [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
 | [GitHub Copilot](https://github.com/features/copilot) | AI coding assistance in supported development environments. | Free tier; limits apply |
 | [Replit](https://replit.com/) | Browser-based coding, collaboration, and app building. | Free tier; limits apply |
-| [Windsurf](https://windsurf.com/) | AI-powered development environment. | Free tier; limits apply |
 
 ## 🎨 Image & Design
 
