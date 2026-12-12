@@ -14,7 +14,7 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [x] Establish consistent categories and pricing labels.
 - [x] Publish an entry-verification policy with source evidence and review cadence.
 - [x] Review every existing entry against its official product page and current access terms; record dated evidence for all 34 current entries in `VERIFICATION.md`.
-- [ ] Review GitHub Actions results and fix any remaining failures.
+- [x] Review GitHub Actions results and fix any remaining failures; latest Markdown lint and link check both pass.
 
 ## Phase 2 — Better discovery
 
@@ -28,7 +28,7 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [ ] Welcome first-time contributors and review submissions consistently.
 - [ ] Publish a release/update note when significant curation changes are made.
 - [ ] Consider GitHub Discussions if recurring community questions justify it.
-- [ ] Establish a regular editorial review cadence.
+- [x] Establish a 90-day editorial review cadence for pricing and access labels.
 
 ## Quality gates for new entries
 
