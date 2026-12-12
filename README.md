@@ -96,7 +96,7 @@ AI-assisted coding environments, programming agents, and developer workflows.
 - **[Goose](https://block.github.io/goose/)** ([source](https://github.com/aaif-goose/goose)) — Extensible open-source AI agent that can install, execute, edit, and test with LLMs. _Access:_ Apache-2.0; model/provider costs may apply.
 - **[OpenCode](https://opencode.ai/)** ([source](https://github.com/anomalyco/opencode)) — Open-source AI coding agent for terminal-based development. _Access:_ MIT; model/provider costs may apply.
 - **[OpenHands](https://openhands.dev/)** ([source](https://github.com/OpenHands/OpenHands)) — Open-source AI-driven development platform with coding agents. _Access:_ MIT; model/provider and hosting costs may apply.
-- **[Cursor](https://cursor.com/)** ([plans and model information](https://docs.grok.com/build/agents-window/models-and-pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plans are evolving.
+- **[Cursor](https://cursor.com/)** ([official pricing](https://cursor.com/pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plan names and allowances may change.
 - **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; monthly usage limits apply.
 - **[Replit](https://replit.com/)** ([pricing](https://replit.com/pricing)) — Browser-based coding, collaboration, and app building. _Access:_ Starter free plan; limits apply.
 
