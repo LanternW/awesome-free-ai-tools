@@ -56,6 +56,9 @@ The goal is simple: make it easier to discover useful tools, understand what the
 - [Pricing labels](#-pricing-labels)
 - [How to contribute](#-how-to-contribute)
 - [Project standards](#-project-standards)
+- [Roadmap](ROADMAP.md)
+- [Changelog](CHANGELOG.md)
+- [Accessibility](ACCESSIBILITY.md)
 - [Support and security](#-support-and-security)
 - [Disclaimer](#-disclaimer)
 
@@ -165,6 +168,9 @@ Please do not submit misleading claims, duplicate entries, affiliate links, or t
 This project uses a lightweight, transparent contribution process:
 
 - [Governance](GOVERNANCE.md) explains maintainer roles and editorial decisions.
+- [Roadmap](ROADMAP.md) shows project priorities and quality gates.
+- [Changelog](CHANGELOG.md) records notable curation and process changes.
+- [Accessibility](ACCESSIBILITY.md) explains how we make this directory easier to use.
 - [Security policy](SECURITY.md) explains how to report repository vulnerabilities.
 - [Code of Conduct](CODE_OF_CONDUCT.md) sets expectations for a welcoming community.
 - GitHub Actions checks Markdown formatting and scans Markdown links on pull requests and scheduled runs.
