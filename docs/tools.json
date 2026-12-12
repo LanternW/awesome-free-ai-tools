@@ -252,7 +252,7 @@
     "category": "Image & Design",
     "description": "Create and edit images with AI-assisted design tools.",
     "access": "Free plan: 5 Playground v3 images per rolling 3-hour window and 6 monthly credits shared across tools.",
-    "url": "https://playground.com/",
+    "url": "https://playgroundai.com/",
     "type": "Hosted"
   },
   {
@@ -260,7 +260,7 @@
     "category": "Open-Source & Local AI",
     "description": "Open-source desktop AI assistant for running language models locally or connecting cloud providers.",
     "access": "Apache-2.0; local compute required for local models; individual model licenses vary.",
-    "url": "https://jan.ai/",
+    "url": "https://www.jan.ai/",
     "type": "Open source"
   },
   {
