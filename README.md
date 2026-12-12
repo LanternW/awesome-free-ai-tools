@@ -1,2 +1,167 @@
-# awesome-free-ai-tools
-awesome-list, ai-tools, free-ai, artificial-intelligence, machine-learning, open-source, developer-tools, productivity, resources
+# Awesome Free AI Tools 🚀
+
+<p align="center">
+  <strong>Discover. Explore. Create.</strong><br />
+  A carefully curated directory of useful AI tools, free plans, and open-source alternatives.
+</p>
+
+<p align="center">
+  <a href="#-ai-assistants--chatbots">AI Assistants</a> ·
+  <a href="#-coding--developer-tools">Coding</a> ·
+  <a href="#-image--design">Image & Design</a> ·
+  <a href="#-research--learning">Research</a> ·
+  <a href="#-audio--video">Audio & Video</a>
+</p>
+
+<p align="center">
+  <em>Quality first, Stars will follow.</em>
+</p>
+
+---
+
+## 🌍 About
+
+**Awesome Free AI Tools** is a community-maintained collection of useful artificial intelligence tools for students, developers, creators, researchers, and curious minds.
+
+The goal is simple: make it easier to discover useful tools, understand what their free access includes, and find open-source options.
+
+**বাংলায়:** দরকারি AI টুল, ফ্রি প্ল্যান এবং ওপেন-সোর্স বিকল্পগুলোকে যাচাই করে এক জায়গায় সাজানোই এই প্রজেক্টের উদ্দেশ্য।
+
+### Our principles
+
+- **Useful over huge:** prioritize genuinely helpful tools over long, low-quality lists.
+- **Official links:** link to the tool's official website or source repository.
+- **Honest pricing labels:** free plans often have limits; we do not call them unlimited.
+- **Community maintained:** corrections and well-described suggestions are welcome.
+- **Respectful and safe:** follow each service's terms, privacy policy, and license.
+
+## 📚 Contents
+
+- [AI Assistants & Chatbots](#-ai-assistants--chatbots)
+- [Coding & Developer Tools](#-coding--developer-tools)
+- [Image & Design](#-image--design)
+- [Research & Learning](#-research--learning)
+- [Writing & Productivity](#-writing--productivity)
+- [Audio & Video](#-audio--video)
+- [Open-Source & Local AI](#-open-source--local-ai)
+- [AI Model & Developer Platforms](#-ai-model--developer-platforms)
+- [Pricing labels](#-pricing-labels)
+- [How to contribute](#-how-to-contribute)
+- [Disclaimer](#-disclaimer)
+
+## 🤖 AI Assistants & Chatbots
+
+| Tool | What it does | Access |
+|---|---|---|
+| [ChatGPT](https://chatgpt.com/) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; limits apply |
+| [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
+| [Claude](https://claude.ai/) | AI assistant for writing, analysis, and coding. | Free plan; limits apply |
+| [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
+| [Perplexity](https://www.perplexity.ai/) | Answer engine for web-assisted research. | Free plan; limits apply |
+| [DeepSeek](https://chat.deepseek.com/) | AI chat and reasoning assistant. | Free access; availability may vary |
+| [Mistral Le Chat](https://chat.mistral.ai/) | Conversational assistant from Mistral AI. | Free access; limits apply |
+
+## 💻 Coding & Developer Tools
+
+| Tool | What it does | Access |
+|---|---|---|
+| [GitHub Copilot](https://github.com/features/copilot) | AI coding assistance in supported development environments. | Free tier; limits apply |
+| [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
+| [Windsurf](https://windsurf.com/) | AI-powered development environment. | Free tier; limits apply |
+| [Replit](https://replit.com/) | Browser-based coding, collaboration, and app building. | Free tier; limits apply |
+| [Google AI Studio](https://aistudio.google.com/) | Experiment with Google's generative AI models. | Free tier; quotas and terms apply |
+
+## 🎨 Image & Design
+
+| Tool | What it does | Access |
+|---|---|---|
+| [Adobe Firefly](https://firefly.adobe.com/) | Generative image creation and editing tools. | Free credits; limits apply |
+| [Canva](https://www.canva.com/) | Visual design platform with AI-assisted features. | Free plan; some features paid |
+| [Leonardo AI](https://leonardo.ai/) | AI image generation and creative tools. | Free tier; limits apply |
+| [Ideogram](https://ideogram.ai/) | Image generation with a focus on text rendering. | Free tier; limits apply |
+| [Microsoft Designer](https://designer.microsoft.com/) | AI-assisted visual and graphic design. | Availability and limits vary |
+
+## 🔬 Research & Learning
+
+| Tool | What it does | Access |
+|---|---|---|
+| [NotebookLM](https://notebooklm.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; limits apply |
+| [Elicit](https://elicit.com/) | AI-assisted academic literature discovery and review. | Free tier; limits apply |
+| [Consensus](https://consensus.app/) | Search and explore research papers. | Free tier; limits apply |
+| [Semantic Scholar](https://www.semanticscholar.org/) | Search academic papers and research. | Free |
+
+## ✍️ Writing & Productivity
+
+| Tool | What it does | Access |
+|---|---|---|
+| [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free plan; limits apply |
+| [Grammarly](https://www.grammarly.com/) | Writing feedback and proofreading assistance. | Free plan; some features paid |
+| [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
+| [DeepL Write](https://www.deepl.com/write) | Writing and phrasing suggestions. | Free access; limits may apply |
+
+## 🎧 Audio & Video
+
+| Tool | What it does | Access |
+|---|---|---|
+| [ElevenLabs](https://elevenlabs.io/) | AI voice generation and audio tools. | Free tier; limits apply |
+| [Suno](https://suno.com/) | AI music generation. | Free tier; terms and limits apply |
+| [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | Open source; local compute required |
+
+## 🧠 Open-Source & Local AI
+
+| Tool | What it does | Access |
+|---|---|---|
+| [Ollama](https://ollama.com/) | Run supported language models locally. | Open source |
+| [Hugging Face](https://huggingface.co/) | Discover and share models, datasets, and demos. | Free tier; some paid services |
+| [LM Studio](https://lmstudio.ai/) | Discover and run local LLMs. | Free for personal use; check current terms |
+| [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | Open model code for text-to-image generation. | License-dependent |
+
+## 🛠️ AI Model & Developer Platforms
+
+| Platform | What it does | Access |
+|---|---|---|
+| [Hugging Face](https://huggingface.co/) | Model hosting, datasets, and machine-learning collaboration. | Free tier; limits apply |
+| [Google AI Studio](https://aistudio.google.com/) | Prototype with Gemini models and developer tools. | Free tier; quotas apply |
+| [OpenRouter](https://openrouter.ai/) | Unified API access to multiple AI models. | Some free models; usage varies |
+| [Replicate](https://replicate.com/) | Run machine-learning models through an API. | Usage-based; check current pricing |
+
+## 🏷️ Pricing labels
+
+We use practical labels rather than promising that a service is permanently free:
+
+- **Free:** a usable free option is available. Usage limits may still apply.
+- **Freemium:** basic access is free, while additional features or usage require payment.
+- **Open source:** source code or model weights are available under a stated license. This does not automatically mean hosting or compute is free.
+- **Paid / usage-based:** payment is generally required for the relevant service or usage.
+
+> **Please verify before relying on a pricing label.** Plans, quotas, geographic availability, and terms can change. Always check the provider's official pricing and terms pages.
+
+## 🤝 How to contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+
+A good submission includes:
+
+1. The official tool URL (not a referral or tracking link).
+2. A concise, factual description.
+3. The correct category.
+4. An honest access label (Free, Freemium, Open source, or Paid / usage-based).
+5. A quick check that the entry is not already listed.
+
+Please do not submit misleading claims, duplicate entries, affiliate links, or tools that are unrelated to AI.
+
+## ⭐ Support the project
+
+If this directory saves you time, consider starring the repository, sharing it with others, or contributing a verified tool.
+
+A star is appreciated, but accuracy and usefulness come first.
+
+## ⚠️ Disclaimer
+
+This is an independent community-curated directory. We are not affiliated with the listed providers. Product names and trademarks belong to their respective owners.
+
+Tool features, pricing, availability, and terms may change. We aim to keep entries useful, but cannot guarantee the accuracy or continued availability of third-party services. Review official documentation and privacy policies before use.
+
+## 📄 License
+
+The original documentation and curated list in this repository are released under the [MIT License](LICENSE). Third-party names, trademarks, services, and linked content remain subject to their respective owners' terms and licenses.
