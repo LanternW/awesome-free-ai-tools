@@ -8,6 +8,7 @@ The project is currently in its initial public curation phase. Individual tool p
 
 ### Changed
 
+- Added current official access and pricing details for Google Gemini, Cursor, QuillBot, and Replicate.
 - Refreshed Gemini Notebook, Grammarly, LanguageTool, Microsoft Designer, Semantic Scholar, and DeepL Write access notes using official provider pages.
 - Updated NotebookLM to its current name, Gemini Notebook, following Google's official July 2026 rebrand.
 - Added current official access, pricing, and licensing details for Claude, Consensus, Elicit, DeepL Write, Suno, LM Studio, Whisper, Stable Diffusion, Google AI Studio, Hugging Face, and OpenRouter.
