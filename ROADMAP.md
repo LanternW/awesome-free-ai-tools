@@ -19,7 +19,8 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [x] Make website tool and category totals derive from the live JSON dataset.
 - [x] Expand the coding-agent category after identifying a meaningful coverage gap; continue evidence-led category reviews.
 - [ ] Add a concise hosted-versus-local comparison guide.
-- [ ] Review category balance and add high-value tools where evidence supports them.
+- [x] Review category balance and add six evidence-backed tools to underrepresented categories.
+- [ ] Continue reviewing gaps in writing, research, image, and developer-platform categories.
 
 ## Phase 3 — Community operations
 
@@ -33,6 +34,7 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [x] Publish the website with GitHub Pages.
 - [ ] Add a comparison view after structured data has been reviewed.
 - [ ] Track contribution and broken-link trends; avoid vanity metrics.
+- [x] Add an accessible reset-filters control and clearer loading/error states to the directory website.
 - [ ] Review all 40 entries quarterly and update stale entries.
 
 ## Quality gates for new entries

@@ -88,6 +88,22 @@
     "type": "Hosted"
   },
   {
+    "name": "Adobe Podcast",
+    "category": "Audio & Video",
+    "description": "Browser-based podcast recording and speech enhancement tools.",
+    "access": "Free plan: Enhance Speech files up to 30 minutes and 1 hour/day; Studio projects up to 30 minutes and 2 downloads/day.",
+    "url": "https://podcast.adobe.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Descript",
+    "category": "Audio & Video",
+    "description": "Edit audio and video by editing transcripts, with AI-assisted production tools.",
+    "access": "Free plan: 1 media hour/month and 100 one-time AI credits; AI features are limited.",
+    "url": "https://www.descript.com/",
+    "type": "Hosted"
+  },
+  {
     "name": "ElevenLabs",
     "category": "Audio & Video",
     "description": "AI voice generation and audio tools.",
@@ -232,6 +248,30 @@
     "type": "Hosted"
   },
   {
+    "name": "Playground AI",
+    "category": "Image & Design",
+    "description": "Create and edit images with AI-assisted design tools.",
+    "access": "Free plan: 5 Playground v3 images per rolling 3-hour window and 6 monthly credits shared across tools.",
+    "url": "https://playgroundai.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "Jan",
+    "category": "Open-Source & Local AI",
+    "description": "Open-source desktop AI assistant for running language models locally or connecting cloud providers.",
+    "access": "Apache-2.0; local compute required for local models; individual model licenses vary.",
+    "url": "https://www.jan.ai/",
+    "type": "Open source"
+  },
+  {
+    "name": "llama.cpp",
+    "category": "Open-Source & Local AI",
+    "description": "Efficient C/C++ inference engine for running large language models on a range of local hardware.",
+    "access": "MIT; local compute required; downloaded model licenses vary.",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "type": "Open source"
+  },
+  {
     "name": "LM Studio",
     "category": "Open-Source & Local AI",
     "description": "Discover and run local large language models.",
@@ -277,6 +317,14 @@
     "description": "Research and note-taking grounded in sources you provide.",
     "access": "Free standard plan; usage limits apply.",
     "url": "https://notebook.google.com/",
+    "type": "Hosted"
+  },
+  {
+    "name": "ResearchRabbit",
+    "category": "Research & Learning",
+    "description": "Discover related academic papers and visualize citation and reference networks.",
+    "access": "Free Forever: unlimited searches, libraries and collections; up to 50 seed articles.",
+    "url": "https://www.researchrabbit.ai/",
     "type": "Hosted"
   },
   {

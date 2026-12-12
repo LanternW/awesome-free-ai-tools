@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Discover. Compare. Create.</strong><br />
-  A curated, community-maintained directory of useful AI tools, free tiers, and open-source alternatives.
+  A community-curated directory of useful AI tools, free tiers, and open-source alternatives.
 </p>
 
 <p align="center">
@@ -109,6 +109,7 @@ AI image generation, visual creation, and design tools.
 - **[Ideogram](https://ideogram.ai/)** ([available plans](https://docs.ideogram.ai/plans-and-billing/available-plans)) — Image generation with a focus on text rendering. _Access:_ Free credits only for eligible accounts; new accounts may receive none.
 - **[Leonardo AI](https://leonardo.ai/)** ([pricing](https://leonardo.ai/pricing)) — AI image generation and creative tools. _Access:_ Free plan; 150 daily tokens; creations are public by default.
 - **[Microsoft Designer](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer)** — AI-assisted visual and graphic design. _Access:_ Free plan; monthly AI credits apply.
+- **[Playground AI](https://playground.com/)** ([pricing](https://playgroundai.com/design/pricing)) — AI image generation and editing with design tools. _Access:_ Free plan; 5 Playground v3 images per rolling 3-hour window and 6 monthly credits shared across tools.
 
 ## 🔬 Research & Learning
 
@@ -117,6 +118,7 @@ Tools for academic discovery, literature review, source-grounded research, and l
 - **[Consensus](https://consensus.app/)** ([plan details](https://help.consensus.app/en/articles/10087865-subscription-plans)) — Search and explore research papers. _Access:_ Free tier; research usage limits apply.
 - **[Elicit](https://elicit.com/)** ([pricing](https://elicit.com/pricing)) — AI-assisted academic literature discovery and review. _Access:_ Free Basic plan; agent/report limits apply.
 - **[Gemini Notebook](https://notebook.google.com/)** ([plans](https://notebook.google/plans)) — Research and note-taking grounded in sources you provide. _Access:_ Free standard plan; usage limits apply.
+- **[ResearchRabbit](https://www.researchrabbit.ai/)** ([pricing](https://www.researchrabbit.ai/pricing)) — Discover related papers and map citation networks. _Access:_ Free Forever; unlimited searches and collections, up to 50 seed articles.
 - **[Semantic Scholar](https://www.semanticscholar.org/)** ([FAQ](https://webflow.semanticscholar.org/faq)) — Free AI-powered search for academic papers. _Access:_ Free; some full texts remain publisher-restricted.
 
 ## ✍️ Writing & Productivity
@@ -133,6 +135,8 @@ Writing assistance, grammar feedback, and productivity tools.
 Speech recognition, voice generation, and AI-assisted media creation.
 
 - **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; commercial licensing requires a paid plan.
+- **[Adobe Podcast](https://podcast.adobe.com/)** ([plan limits](https://podcast.adobe.com/plans)) — Browser-based podcast recording and speech enhancement. _Access:_ Free plan; Enhance Speech files up to 30 minutes and 1 hour/day; Studio projects up to 30 minutes and 2 downloads/day.
+- **[Descript](https://www.descript.com/)** ([pricing](https://www.descript.com/pricing)) — Edit audio and video by editing transcripts, with AI-assisted production tools. _Access:_ Free plan; 1 media hour/month and 100 one-time AI credits; AI features are limited.
 - **[Suno](https://suno.com/)** ([pricing](https://suno.com/pricing)) — AI music generation. _Access:_ Free plan; 50 song credits/day; no monthly downloads or commercial rights.
 - **[Whisper](https://github.com/openai/whisper)** ([license](https://github.com/openai/whisper/blob/main/LICENSE)) — Open-source speech recognition model. _Access:_ MIT; local compute required.
 
@@ -140,6 +144,8 @@ Speech recognition, voice generation, and AI-assisted media creation.
 
 Projects and software for running or working with AI models locally.
 
+- **[Jan](https://jan.ai/)** ([source and license](https://github.com/janhq/jan)) — Open-source desktop assistant for local models or connected cloud providers. _Access:_ Apache-2.0; local compute required for local models; model licenses vary.
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** ([license](https://github.com/ggml-org/llama.cpp/blob/master/LICENSE)) — Efficient C/C++ inference engine for running language models locally. _Access:_ MIT; local compute required; downloaded model licenses vary.
 - **[LM Studio](https://lmstudio.ai/)** ([pricing and terms](https://lmstudio.ai/pricing)) — Discover and run local large language models. _Access:_ Free for home and work use; local compute required.
 - **[Ollama](https://ollama.com/)** ([source](https://github.com/ollama/ollama)) — Run supported language models locally. _Access:_ Ollama is MIT-licensed; individual model licenses vary.
 - **[Stable Diffusion](https://github.com/CompVis/stable-diffusion)** ([license](https://github.com/CompVis/stable-diffusion/blob/main/LICENSE)) — Text-to-image model and research code. _Access:_ CreativeML OpenRAIL-M; use-based restrictions apply.
