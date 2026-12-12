@@ -58,5 +58,17 @@ The current directory is a curated starting point. Do not interpret the presence
 | DeepSeek | [Official app page](https://www.deepseek.com/en/download/); [official announcement](https://api-docs.deepseek.com/news/news250115/) | Official sources describe the assistant app as free to use. Availability and current limits should be checked in-product. | 2026-12-12 |
 | Ideogram | [Official plan documentation](https://docs.ideogram.ai/plans-and-billing/available-plans) | New accounts start with zero free credits; some pre-existing eligible accounts receive weekly credits. Do not present this as a generally available free plan. | 2026-12-12 |
 | Leonardo AI | [Official pricing](https://leonardo.ai/pricing) | Free plan lists 150 daily fast tokens; free creations are public by default. | 2026-12-12 |
+| Claude | [Official pricing](https://claude.com/pricing) | A $0 Free plan is listed; usage limits reset over time and weekly. | 2026-12-12 |
+| Gemini Notebook | [Google's official rename announcement](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) | NotebookLM was renamed Gemini Notebook in July 2026; existing notebooks and links continue to work. | 2026-12-12 |
+| Consensus | [Official subscription-plan help page](https://help.consensus.app/en/articles/10087865-subscription-plans) | Free tier is $0 with limited research-agent, search, extraction, and API/MCP usage. | 2026-12-12 |
+| Elicit | [Official pricing](https://elicit.com/pricing) | Basic plan is free; research-agent and report usage is limited. | 2026-12-12 |
+| DeepL Write | [Official free terms](https://www.deepl.com/en/terms-of-use?tab=free); [character limits](https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write) | Free website use is available up to 1,500 characters per request; free terms allow submitted content to be processed to improve services. | 2026-12-12 |
+| Suno | [Official pricing](https://suno.com/pricing) | Free plan lists 50 song credits per day; downloads and commercial rights are not included. | 2026-12-12 |
+| LM Studio | [Official pricing and terms](https://lmstudio.ai/pricing) | Free plan includes local model running; local compute remains the user's responsibility. | 2026-12-12 |
+| Whisper | [Official repository license](https://github.com/openai/whisper/blob/main/LICENSE) | Repository license is MIT. | 2026-12-12 |
+| Stable Diffusion | [Official CompVis repository and model license](https://github.com/CompVis/stable-diffusion) | The model weights use CreativeML OpenRAIL-M with specific use-based restrictions. | 2026-12-12 |
+| Google AI Studio | [Official Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) | Free tier applies to selected models; usage quotas and data-use terms differ from paid tiers. | 2026-12-12 |
+| Hugging Face | [Official pricing](https://huggingface.co/pricing); [Inference Providers billing](https://huggingface.co/docs/inference-providers/main/pricing) | Hub access has free options, but Free accounts have no included monthly inference credits. | 2026-12-12 |
+| OpenRouter | [Official pricing](https://openrouter.ai/pricing) | Free plan lists 25+ free models; paid model inference is billed at provider rates. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
