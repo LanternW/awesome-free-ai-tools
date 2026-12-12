@@ -84,5 +84,11 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 | Goose | [Official source repository](https://github.com/aaif-goose/goose) | Repository declares Apache-2.0. Model/provider costs may apply. | 2026-12-12 |
 | OpenCode | [Official source repository](https://github.com/anomalyco/opencode) | Repository declares MIT. Model/provider costs may apply. | 2026-12-12 |
 | OpenHands | [Official source repository](https://github.com/OpenHands/OpenHands) | Repository declares MIT. Model/provider and hosting costs may apply. | 2026-12-12 |
+| Adobe Podcast | [Official plans and limits](https://podcast.adobe.com/plans) | Free Enhance Speech: files up to 30 minutes and 1 hour/day; Studio projects up to 30 minutes and 2 downloads/day. | 2026-12-13 |
+| Descript | [Official pricing](https://www.descript.com/pricing) | Free plan lists 1 media hour/month and 100 one-time AI credits; AI tools are limited. | 2026-12-13 |
+| Jan | [Official repository](https://github.com/janhq/jan); [license](https://github.com/janhq/jan/blob/main/LICENSE) | Repository states Apache-2.0; local inference requires suitable hardware and model licenses vary. | 2026-12-13 |
+| llama.cpp | [Official repository](https://github.com/ggml-org/llama.cpp); [license](https://github.com/ggml-org/llama.cpp/blob/master/LICENSE) | Repository declares MIT; downloaded model licenses are separate. | 2026-12-13 |
+| Playground AI | [Official pricing](https://playgroundai.com/design/pricing) | Free plan lists 5 Playground v3 images per rolling 3-hour window and 6 monthly credits shared across other models/tools. | 2026-12-13 |
+| ResearchRabbit | [Official pricing](https://www.researchrabbit.ai/pricing); [free-tier guide](https://learn.researchrabbit.ai/en/articles/12865509-researchrabbit-free-tier) | Free Forever tier includes unlimited searches and collections and up to 50 seed articles. | 2026-12-13 |
 
 The initial 34 entries have dated source checks recorded above. The six coding-agent additions have source and license checks, but their pricing and hosted model access have not all been independently verified. The claims below were rechecked against official provider pages on 2026-12-13; these are point-in-time snapshots, not permanent guarantees. Re-check official sources at least every 90 days.
