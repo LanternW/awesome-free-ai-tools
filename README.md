@@ -52,6 +52,10 @@ This repository brings together:
 - **Transparent maintenance:** publish verification notes and use automated Markdown and link checks.
 - **Independent listings:** no paid placement, affiliate ranking, or implied endorsement.
 
+## 🌐 Searchable directory
+
+Browse the [searchable AI tools directory](docs/) with keyword search and filters for category and access type. To publish it, follow [`docs/README.md`](docs/README.md).
+
 ## 🧭 Contents
 
 - [AI Assistants & Chatbots](#-ai-assistants--chatbots)
