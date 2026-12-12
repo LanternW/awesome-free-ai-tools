@@ -125,7 +125,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [LM Studio](https://lmstudio.ai/) | Discover and run local LLMs. | Free for personal use; check current terms |
-| [Ollama](https://ollama.com/) | Run supported language models locally. | Open source |
+| [Ollama](https://ollama.com/) ([source](https://github.com/ollama/ollama)) | Run supported language models locally. | MIT; model licenses vary |
 | [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | Open model code for text-to-image generation. | License-dependent |
 
 ## 🛠️ AI Model & Developer Platforms
