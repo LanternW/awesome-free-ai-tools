@@ -67,11 +67,11 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [ChatGPT](https://chatgpt.com/) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; limits apply |
+| [ChatGPT](https://chatgpt.com/) ([free plan](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; tool-specific limits apply |
 | [Claude](https://claude.ai/) | AI assistant for writing, analysis, and coding. | Free plan; limits apply |
 | [DeepSeek](https://chat.deepseek.com/) | AI chat and reasoning assistant. | Free access; availability may vary |
 | [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
-| [Microsoft Copilot](https://copilot.cloud.microsoft/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
+| [Microsoft Copilot](https://copilot.cloud.microsoft/) ([free access](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365)) | AI assistant integrated with Microsoft's services. | Free access; availability and limits vary |
 | [Mistral Vibe](https://mistral.ai/products/vibe/) | Mistral's AI chat assistant and agent for work and coding, formerly Le Chat. | Free plan; features and limits apply |
 | [Perplexity](https://www.perplexity.ai/) ([pricing](https://www.perplexity.ai/enterprise/pricing)) | Answer engine for web-assisted research. | Free plan; limits apply |
 
@@ -88,8 +88,8 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [Adobe Firefly](https://firefly.adobe.com/) | Generative image creation and editing tools. | Free credits; limits apply |
-| [Canva](https://www.canva.com/) | Visual design platform with AI-assisted features. | Free plan; some features paid |
+| [Adobe Firefly](https://firefly.adobe.com/) ([pricing](https://www.adobe.com/products/firefly/plans.html)) | Generative image creation and editing tools. | Free daily generations; limits apply |
+| [Canva](https://www.canva.com/) ([pricing](https://www.canva.com/pricing/)) | Visual design platform with AI-assisted features. | Free plan; AI allowance is limited |
 | [Ideogram](https://ideogram.ai/) | Image generation with a focus on text rendering. | Free tier; limits apply |
 | [Leonardo AI](https://leonardo.ai/) | AI image generation and creative tools. | Free tier; limits apply |
 | [Microsoft Designer](https://designer.microsoft.com/) | AI-assisted visual and graphic design. | Availability and limits vary |
@@ -116,7 +116,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [ElevenLabs](https://elevenlabs.io/) ([pricing](https://elevenlabs.io/pricing)) | AI voice generation and audio tools. | Free tier; monthly credits and feature limits apply |
+| [ElevenLabs](https://elevenlabs.io/) ([pricing](https://elevenlabs.io/pricing)) | AI voice generation and audio tools. | Free plan; 10,000 monthly credits; limits apply |
 | [Suno](https://suno.com/) | AI music generation. | Free tier; terms and limits apply |
 | [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | Open source; local compute required |
 
