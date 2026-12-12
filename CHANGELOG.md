@@ -8,6 +8,8 @@ The project is currently in its initial public curation phase. Individual tool p
 
 ### Changed
 
+- Narrowed link-check exceptions to a documented list of provider endpoints that block automated clients; all other URLs retain strict 200–399 acceptance.
+- Switched Microsoft Copilot to Microsoft's current canonical web address.
 - Added direct official pricing links for selected entries whose free-plan status was checked.
 - Added Ollama's official source repository and clarified that model licenses vary independently of the runner's MIT license.
 - Updated the Mistral assistant entry to Mistral Vibe (formerly Le Chat) after the provider's product rename.
