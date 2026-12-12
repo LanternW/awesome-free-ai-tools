@@ -32,6 +32,7 @@ If pricing is unclear or changes often, say **"Check current pricing"** rather t
 ## Quality standards
 
 We may decline entries that are:
+
 - Broken, duplicate, misleading, or unrelated.
 - Primarily promotional, affiliate, or referral links.
 - Missing a useful description or official link.
