@@ -24,6 +24,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Check links in Markdown
         uses: lycheeverse/lychee-action@v2
+        # Some providers return 403 to automated clients even when their sites are
+        # available in browsers. Gemini's root URL currently triggers a lychee HTTP/2 error.
         with:
           args: >-
             --verbose
