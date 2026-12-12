@@ -9,7 +9,6 @@
   <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/link-check.yml"><img src="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/link-check.yml/badge.svg" alt="Link check workflow status" /></a>
   <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/markdown-lint.yml"><img src="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/markdown-lint.yml/badge.svg" alt="Markdown lint workflow status" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/github/license/mhsupto7860/awesome-free-ai-tools" alt="MIT License" /></a>
-  <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/stargazers"><img src="https://img.shields.io/github/stars/mhsupto7860/awesome-free-ai-tools?style=flat" alt="GitHub stars" /></a>
   <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/issues"><img src="https://img.shields.io/github/issues/mhsupto7860/awesome-free-ai-tools" alt="Open issues" /></a>
 </p>
 
@@ -205,7 +204,7 @@ Please avoid duplicates, referral/tracking links, unsupported claims, promotiona
 
 ## ⭐ Support the project
 
-If this directory saves you time, consider [starring the repository](https://github.com/mhsupto7860/awesome-free-ai-tools/stargazers), sharing it with other builders, or contributing a verified tool.
+If this directory saves you time, consider [starring the repository](https://github.com/mhsupto7860/awesome-free-ai-tools), sharing it with other builders, or contributing a verified tool.
 
 A star is appreciated, but accuracy and usefulness come first.
 
