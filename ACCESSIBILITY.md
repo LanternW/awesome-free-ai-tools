@@ -20,4 +20,4 @@ If you encounter an accessibility barrier in this repository, open an issue usin
 - The assistive technology or browser involved, if you are comfortable sharing it.
 - A suggested improvement, if you have one.
 
-We will review reports and prioritize practical improvements. This policy covers this repository's content, not the accessibility of third-party services listed here.
+We will review reports and prioritize practical improvements. We welcome clear, constructive feedback. This policy covers this repository's content, not the accessibility of third-party services listed here.
