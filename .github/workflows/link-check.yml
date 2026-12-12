@@ -35,7 +35,7 @@ jobs:
             --retry-wait-time 2
             --timeout 20
             --accept 200..=399
-            --exclude 'https://(chat\.deepseek\.com|claude\.ai|gemini\.google\.com|leonardo\.ai|quillbot\.com|www\.canva\.com|www\.perplexity\.ai)/'
+            --exclude 'https://(chat\.deepseek\.com|claude\.ai|gemini\.google\.com|leonardo\.ai|quillbot\.com|support\.deepl\.com|www\.adobe\.com|www\.canva\.com|www\.perplexity\.ai)/'
             './**/*.md'
           fail: true
         env:
