@@ -235,7 +235,6 @@ Features, pricing, availability, and terms may change. We work to keep entries u
 
 The original documentation and curated list in this repository are released under the [MIT License](LICENSE). Third-party names, trademarks, services, source code, model weights, datasets, and linked content remain subject to their respective owners' terms and licenses.
 
-
 ## Directory sections and offer data
 
 The website has three navigation sections:
