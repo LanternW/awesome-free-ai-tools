@@ -17,6 +17,7 @@ The project is in its initial public curation phase. Individual tool plans, limi
 
 ### Documentation and project operations
 
+- Added weekly Dependabot monitoring for GitHub Actions dependencies.
 - Added a dated verification log covering all 34 current README entries, plus a 90-day review cadence.
 - Expanded the tool suggestion issue template to request official evidence and the date checked.
 - Added project governance, security, support, accessibility, and contribution guidance.
