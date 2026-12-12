@@ -54,7 +54,7 @@ This repository brings together:
 
 ## 🌐 Searchable directory
 
-Browse the [searchable AI tools directory](docs/) with keyword search and filters for category and access type. To publish it, follow [`docs/README.md`](docs/README.md).
+Browse the [searchable AI tools directory](docs/) with keyword search and filters for category and access model. To publish it, follow [`docs/README.md`](docs/README.md).
 
 ## 🧭 Contents
 
@@ -82,7 +82,7 @@ Tools for general-purpose chat, reasoning, research, and everyday assistance.
 - **[DeepSeek](https://chat.deepseek.com/)** — AI chat and reasoning assistant. _Access:_ Free access; availability may vary. [Official app](https://www.deepseek.com/en/download/).
 - **[Google Gemini](https://gemini.google.com/)** — Google's AI assistant for everyday tasks and multimodal help. _Access:_ Free without a paid AI plan; standard limits apply. [Usage limits](https://support.google.com/gemini/answer/16275805).
 - **[Microsoft Copilot](https://copilot.cloud.microsoft/)** — AI assistant integrated with Microsoft's services. _Access:_ Free access; availability and limits vary. [Free vs. paid](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365).
-- **[Mistral Vibe](https://mistral.ai/products/vibe/)** — Mistral's AI assistant and agent for work and coding, formerly Le Chat. _Access:_ Free plan; features and limits apply.
+
 - **[Perplexity](https://www.perplexity.ai/)** — Answer engine for web-assisted research. _Access:_ Free plan; limits apply. [Plans](https://www.perplexity.ai/enterprise/pricing).
 
 ## 💻 Coding & Developer Tools
@@ -92,12 +92,13 @@ AI-assisted coding environments, programming agents, and developer workflows.
 - **[Aider](https://aider.chat/)** ([source](https://github.com/Aider-AI/aider)) — Open-source terminal pair programmer for cloud or local models. _Access:_ Apache-2.0; model/API costs may apply.
 - **[Cline](https://cline.bot/)** ([source](https://github.com/cline/cline)) — Open-source coding agent available as an IDE extension, CLI assistant, and SDK. _Access:_ Apache-2.0; model/provider costs may apply.
 - **[Codex CLI](https://openai.com/codex/)** ([source](https://github.com/openai/codex)) — Open-source terminal coding agent for software engineering tasks. _Access:_ Apache-2.0; model access requires an eligible plan or API billing.
+- **[Cursor](https://cursor.com/)** ([official pricing](https://cursor.com/pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plan names and allowances may change.
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Open-source terminal AI agent for coding and developer workflows. _Access:_ Apache-2.0; Gemini access and quotas depend on the selected sign-in or API route.
+- **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; 2,000 code completions/month plus limited chat and agent usage.
 - **[Goose](https://block.github.io/goose/)** ([source](https://github.com/aaif-goose/goose)) — Extensible open-source AI agent that can install, execute, edit, and test with LLMs. _Access:_ Apache-2.0; model/provider costs may apply.
+- **[Mistral Vibe](https://mistral.ai/products/vibe/)** — Mistral's coding agent for software development workflows. _Access:_ Hosted product; check current pricing and usage limits.
 - **[OpenCode](https://opencode.ai/)** ([source](https://github.com/anomalyco/opencode)) — Open-source AI coding agent for terminal-based development. _Access:_ MIT; model/provider costs may apply.
 - **[OpenHands](https://openhands.dev/)** ([source](https://github.com/OpenHands/OpenHands)) — Open-source AI-driven development platform with coding agents. _Access:_ MIT; model/provider and hosting costs may apply.
-- **[Cursor](https://cursor.com/)** ([official pricing](https://cursor.com/pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plan names and allowances may change.
-- **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; 2,000 code completions/month plus limited chat and agent usage.
 - **[Replit](https://replit.com/)** ([pricing](https://replit.com/pricing)) — Browser-based coding, collaboration, and app building. _Access:_ Starter free plan; limits apply.
 
 ## 🎨 Image & Design
@@ -134,9 +135,9 @@ Writing assistance, grammar feedback, and productivity tools.
 
 Speech recognition, voice generation, and AI-assisted media creation.
 
-- **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; commercial licensing requires a paid plan.
 - **[Adobe Podcast](https://podcast.adobe.com/)** ([plan limits](https://podcast.adobe.com/plans)) — Browser-based podcast recording and speech enhancement. _Access:_ Free plan; Enhance Speech files up to 30 minutes and 1 hour/day; Studio projects up to 30 minutes and 2 downloads/day.
 - **[Descript](https://www.descript.com/)** ([pricing](https://www.descript.com/pricing)) — Edit audio and video by editing transcripts, with AI-assisted production tools. _Access:_ Free plan; 1 media hour/month and 100 one-time AI credits; AI features are limited.
+- **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; commercial licensing requires a paid plan.
 - **[Suno](https://suno.com/)** ([pricing](https://suno.com/pricing)) — AI music generation. _Access:_ Free plan; 50 song credits/day; no monthly downloads or commercial rights.
 - **[Whisper](https://github.com/openai/whisper)** ([license](https://github.com/openai/whisper/blob/main/LICENSE)) — Open-source speech recognition model. _Access:_ MIT; local compute required.
 

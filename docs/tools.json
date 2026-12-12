@@ -40,14 +40,6 @@
     "type": "Hosted"
   },
   {
-    "name": "Mistral Vibe",
-    "category": "AI Assistants & Chatbots",
-    "description": "Mistral's AI assistant and agent for work and coding.",
-    "access": "Free plan; features and limits apply.",
-    "url": "https://mistral.ai/products/vibe/",
-    "type": "Hosted"
-  },
-  {
     "name": "Perplexity",
     "category": "AI Assistants & Chatbots",
     "description": "Answer engine for web-assisted research.",
@@ -182,6 +174,14 @@
     "access": "Apache-2.0; model/provider costs may apply.",
     "url": "https://github.com/aaif-goose/goose",
     "type": "Open source"
+  },
+  {
+    "name": "Mistral Vibe",
+    "category": "Coding & Developer Tools",
+    "description": "Mistral's coding agent for software development workflows.",
+    "access": "Hosted product; check current pricing and usage limits.",
+    "url": "https://mistral.ai/products/vibe/",
+    "type": "Hosted"
   },
   {
     "name": "OpenCode",

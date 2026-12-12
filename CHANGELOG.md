@@ -6,9 +6,14 @@ The project is in its initial public curation phase. Individual tool plans, limi
 
 ## Unreleased
 
+### Accuracy corrections
+
+- Corrected Mistral Vibe's category and description: it is a coding agent, not a rebranded Le Chat general-purpose assistant.
+- Reordered README entries alphabetically within each category and aligned its access-model terminology with the website.
+
 ### Curation updates
 
-- Updated Mistral Le Chat to its current name, Mistral Vibe.
+- Added Mistral Vibe as a coding agent; it is distinct from Mistral's Le Chat assistant.
 - Updated NotebookLM to its current name, Gemini Notebook, following Google's July 2026 rebrand.
 - Replaced the Windsurf listing after its official URL began redirecting to a different product; added Aider as an open-source terminal coding assistant.
 - Clarified limited free-credit eligibility for Ideogram and public-by-default creations on Leonardo AI's free plan.
@@ -18,7 +23,7 @@ The project is in its initial public curation phase. Individual tool plans, limi
 ### Documentation and project operations
 
 - Added weekly Dependabot monitoring for GitHub Actions dependencies.
-- Added a dated verification log covering all 34 current README entries, plus a 90-day review cadence.
+- Added a dated verification log for the initial 34 entries and subsequent source/license checks for later additions, plus a 90-day review cadence.
 - Expanded the tool suggestion issue template to request official evidence and the date checked.
 - Added project governance, security, support, accessibility, and contribution guidance.
 - Added issue and pull-request templates, a roadmap, and this changelog.
