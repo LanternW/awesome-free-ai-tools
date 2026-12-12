@@ -80,7 +80,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [Aider](https://aider.chat/) ([source](https://github.com/Aider-AI/aider)) | Open-source terminal pair programmer that works with cloud or local language models. | Apache-2.0; model/API costs may apply |
-| [Cursor](https://cursor.com/) ([plans](https://cursor.com/docs/models-and-pricing)) | AI coding agent and development environment. | Free plan; limited Agent and Chat use; plans are evolving |
+| [Cursor](https://cursor.com/) ([plans](https://docs.grok.com/build/agents-window/models-and-pricing)) | AI coding agent and development environment. | Free plan; limited Agent and Chat use; plans are evolving |
 | [GitHub Copilot](https://github.com/features/copilot/plans) | AI coding assistance in supported development environments. | Free plan; monthly usage limits apply |
 | [Replit](https://replit.com/) ([pricing](https://replit.com/pricing)) | Browser-based coding, collaboration, and app building. | Starter free plan; limits apply |
 
@@ -132,7 +132,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Platform | What it does | Access |
 |---|---|---|
-| [Google AI Studio](https://aistudio.google.com/) ([Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)) | Prototype with Gemini models and developer tools. | Free tier for selected models; quotas and data terms apply |
+| [Google AI Studio](https://aistudio.google.com/) ([Gemini API pricing](https://aistudio.google.com/docs/pricing)) | Prototype with Gemini models and developer tools. | Free tier for selected models; quotas and data terms apply |
 | [Hugging Face](https://huggingface.co/) ([pricing](https://huggingface.co/pricing)) | Model hosting, datasets, and machine-learning collaboration. | Free Hub access; hosted inference requires credits |
 | [OpenRouter](https://openrouter.ai/) ([pricing](https://openrouter.ai/pricing)) | Unified API access to multiple AI models. | Free models available; paid model usage is billed |
 | [Replicate](https://replicate.com/) ([pricing](https://replicate.com/pricing)) | Run machine-learning models through an API. | Usage-based; pay for model runtime or output |
