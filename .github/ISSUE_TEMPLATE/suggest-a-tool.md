@@ -21,6 +21,12 @@ assignees: []
 - [ ] Paid / usage-based
 - [ ] Not sure
 
+## Official pricing or plan URL
+
+## License / source repository (if open source)
+
 ## How did you verify the information?
+
+Include the official source page(s) and the date you checked them. If you could not verify pricing or licensing, please say so.
 
 ## Anything else?
