@@ -8,6 +8,7 @@ The project is currently in its initial public curation phase. Individual tool p
 
 ### Changed
 
+- Added direct official pricing links for selected entries whose free-plan status was checked.
 - Added Ollama's official source repository and clarified that model licenses vary independently of the runner's MIT license.
 - Updated the Mistral assistant entry to Mistral Vibe (formerly Le Chat) after the provider's product rename.
 - Linked GitHub Copilot directly to its official plans and pricing page.
