@@ -11,8 +11,6 @@ The project is currently in its initial public curation phase. Individual tool p
 - Updated the Mistral assistant entry to Mistral Vibe (formerly Le Chat) after the provider's product rename.
 - Linked GitHub Copilot directly to its official plans and pricing page.
 
-### Changed
-
 - Replaced the Windsurf listing after its official URL began redirecting to a different product; added Aider as an open-source terminal coding assistant. Model/API usage may incur separate costs.
 - Improved the link-check workflow to tolerate bot-protected HTTP 403 responses, retry transient failures, and skip a known Google Gemini HTTP/2 checker incompatibility.
 
