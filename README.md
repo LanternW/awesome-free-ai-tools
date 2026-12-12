@@ -54,7 +54,7 @@ This repository brings together:
 
 ## 🌐 Searchable directory
 
-Browse the [searchable AI tools directory](docs/) with keyword search and filters for category and access model. To publish it, follow [`docs/README.md`](docs/README.md).
+Browse the [searchable directory](docs/) with three sections: **Free AI Tools**, **Student Offers & Discounts**, and **Limited-Time Deals**. The original tool directory and its search and filters remain available. Student and promotional offers are listed only after review against an official source; country eligibility, verification date, and expiry should be shown whenever known. To publish or update the site, follow [`docs/README.md`](docs/README.md).
 
 ## 🧭 Contents
 
