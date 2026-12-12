@@ -32,6 +32,7 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 ## Quality gates for new entries
 
 Every new entry should have:
+
 1. An official product or source-code URL.
 2. A factual, concise description.
 3. A category and an honest access label.
