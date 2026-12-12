@@ -45,7 +45,7 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 | Entry | Official evidence checked | Result | Date |
 |---|---|---|---|
 | Aider | [Official product site](https://aider.chat/); [official GitHub repository and license](https://github.com/Aider-AI/aider) | Terminal-based AI pair programmer; repository declares Apache-2.0. Model-provider/API charges may apply depending on the selected model. | 2026-12-12 |
-| Mistral Vibe | [Official product page](https://mistral.ai/products/vibe/) | Provider states that Le Chat is now Vibe; a free plan is available with limited capabilities. | 2026-12-12 |
+| Mistral Vibe | [Official product page](https://mistral.ai/products/vibe/) | Listed as Mistral's coding agent. Do not conflate it with the separate Le Chat assistant or infer free access; check current product pricing and usage limits. | 2026-12-13 |
 | GitHub Copilot | [Official plans and pricing](https://github.com/features/copilot/plans) | Free plan lists 2,000 code completions per month; chat and agent usage are limited. | 2026-12-13 |
 | Ollama | [Official site](https://ollama.com/); [official repository and license](https://github.com/ollama/ollama) | Official repository declares MIT; the license of each downloadable model must be checked separately. | 2026-12-12 |
 | Perplexity | [Official pricing page](https://www.perplexity.ai/enterprise/pricing) | A $0 Free plan is listed; feature and usage limits apply. | 2026-12-12 |
