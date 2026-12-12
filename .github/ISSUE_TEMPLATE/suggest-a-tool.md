@@ -2,7 +2,6 @@
 name: Suggest an AI tool
 about: Suggest a useful AI tool for the directory
 title: "[Tool suggestion] "
-labels: ["tool-suggestion"]
 assignees: []
 ---
 
@@ -15,6 +14,7 @@ assignees: []
 ## What does it do?
 
 ## Access
+
 - [ ] Free
 - [ ] Freemium
 - [ ] Open source
