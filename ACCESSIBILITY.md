@@ -14,6 +14,7 @@ We want this directory to be usable by as many people as possible.
 ## Reporting barriers
 
 If you encounter an accessibility barrier in this repository, open an issue using the correction template and include:
+
 - The page or file affected.
 - What made it difficult to use.
 - The assistive technology or browser involved, if you are comfortable sharing it.
