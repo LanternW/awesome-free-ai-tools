@@ -55,5 +55,8 @@ The current directory is a curated starting point. Do not interpret the presence
 | Microsoft Copilot | [Official Microsoft support page](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365) | Microsoft describes a free version; features and availability vary by region and account. | 2026-12-12 |
 | Adobe Firefly | [Official plans page](https://www.adobe.com/products/firefly/plans.html) | Firefly Free includes limited daily generations; paid plans have larger allowances. | 2026-12-12 |
 | Canva | [Official pricing page](https://www.canva.com/pricing/) | Free plan is available; AI usage allowance is limited. | 2026-12-12 |
+| DeepSeek | [Official app page](https://www.deepseek.com/en/download/); [official announcement](https://api-docs.deepseek.com/news/news250115/) | Official sources describe the assistant app as free to use. Availability and current limits should be checked in-product. | 2026-12-12 |
+| Ideogram | [Official plan documentation](https://docs.ideogram.ai/plans-and-billing/available-plans) | New accounts start with zero free credits; some pre-existing eligible accounts receive weekly credits. Do not present this as a generally available free plan. | 2026-12-12 |
+| Leonardo AI | [Official pricing](https://leonardo.ai/pricing) | Free plan lists 150 daily fast tokens; free creations are public by default. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
