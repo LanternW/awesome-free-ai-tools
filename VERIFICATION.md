@@ -59,7 +59,6 @@ The current directory is a curated starting point. Do not interpret the presence
 | Ideogram | [Official plan documentation](https://docs.ideogram.ai/plans-and-billing/available-plans) | New accounts start with zero free credits; some pre-existing eligible accounts receive weekly credits. Do not present this as a generally available free plan. | 2026-12-12 |
 | Leonardo AI | [Official pricing](https://leonardo.ai/pricing) | Free plan lists 150 daily fast tokens; free creations are public by default. | 2026-12-12 |
 | Claude | [Official pricing](https://claude.com/pricing) | A $0 Free plan is listed; usage limits reset over time and weekly. | 2026-12-12 |
-| Gemini Notebook | [Google's official rename announcement](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) | NotebookLM was renamed Gemini Notebook in July 2026; existing notebooks and links continue to work. | 2026-12-12 |
 | Consensus | [Official subscription-plan help page](https://help.consensus.app/en/articles/10087865-subscription-plans) | Free tier is $0 with limited research-agent, search, extraction, and API/MCP usage. | 2026-12-12 |
 | Elicit | [Official pricing](https://elicit.com/pricing) | Basic plan is free; research-agent and report usage is limited. | 2026-12-12 |
 | DeepL Write | [Official free terms](https://www.deepl.com/en/terms-of-use?tab=free); [character limits](https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write) | Free website use is available up to 1,500 characters per request; free terms allow submitted content to be processed to improve services. | 2026-12-12 |
@@ -80,4 +79,4 @@ The current directory is a curated starting point. Do not interpret the presence
 | QuillBot | [Official Premium page](https://quillbot.com/premium) | Free plan includes paraphrasing up to 125 words, two modes, basic grammar, and limited usage of other features. | 2026-12-12 |
 | Replicate | [Official pricing](https://replicate.com/pricing) | Usage-based billing; model runs are billed by runtime or input/output depending on model. | 2026-12-12 |
 
-These are initial checks, not a claim that the full directory has been audited.
+All 34 current README entries have an initial dated check recorded above. These are point-in-time snapshots, not permanent guarantees; re-check the official sources at least every 90 days.
