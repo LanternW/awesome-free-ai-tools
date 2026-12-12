@@ -50,6 +50,10 @@ The current directory is a curated starting point. Do not interpret the presence
 | Ollama | [Official site](https://ollama.com/); [official repository and license](https://github.com/ollama/ollama) | Official repository declares MIT; the license of each downloadable model must be checked separately. | 2026-12-12 |
 | Perplexity | [Official pricing page](https://www.perplexity.ai/enterprise/pricing) | A $0 Free plan is listed; feature and usage limits apply. | 2026-12-12 |
 | Replit | [Official pricing](https://replit.com/pricing); [official plan documentation](https://docs.replit.com/references/platforms/chatgpt) | Replit Starter is identified as a free plan; product and Agent usage limits apply. | 2026-12-12 |
-| ElevenLabs | [Official pricing page](https://elevenlabs.io/pricing) | A $0 Free plan is listed with monthly credits and feature limits. | 2026-12-12 |
+| ElevenLabs | [Official pricing page](https://elevenlabs.io/pricing) | A $0 Free plan is listed with 10,000 monthly credits; feature and commercial-use restrictions apply. | 2026-12-12 |
+| ChatGPT | [Official Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Free access is available; tools such as uploads and image creation have separate usage limits. | 2026-12-12 |
+| Microsoft Copilot | [Official Microsoft support page](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365) | Microsoft describes a free version; features and availability vary by region and account. | 2026-12-12 |
+| Adobe Firefly | [Official plans page](https://www.adobe.com/products/firefly/plans.html) | Firefly Free includes limited daily generations; paid plans have larger allowances. | 2026-12-12 |
+| Canva | [Official pricing page](https://www.canva.com/pricing/) | Free plan is available; AI usage allowance is limited. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
