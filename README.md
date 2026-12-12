@@ -33,6 +33,7 @@
 **Awesome Free AI Tools** helps students, developers, creators, researchers, and curious minds discover useful AI services without searching dozens of websites.
 
 This repository brings together:
+
 - **Hosted AI tools** with free plans or free usage options.
 - **Open-source projects** that can be inspected, self-hosted, or run locally.
 - **Developer platforms** for experimenting with models and building AI-powered products.
