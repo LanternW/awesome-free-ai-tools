@@ -39,3 +39,11 @@ The link checker verifies whether a URL responds to an automated request. Some p
 ## Current directory status
 
 The current directory is a curated starting point. Do not interpret the presence of an entry or a generic access label as a dated, independently verified pricing or licensing certification. The project will add dated evidence as entries are reviewed.
+
+## Initial verification log
+
+| Entry | Official evidence checked | Result | Date |
+|---|---|---|---|
+| Aider | [Official product site](https://aider.chat/); [official GitHub repository and license](https://github.com/Aider-AI/aider) | Terminal-based AI pair programmer; repository declares Apache-2.0. Model-provider/API charges may apply depending on the selected model. | 2026-12-12 |
+
+This is a single-entry check, not a claim that the full directory has been audited.
