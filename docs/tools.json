@@ -91,7 +91,7 @@
     "name": "ElevenLabs",
     "category": "Audio & Video",
     "description": "AI voice generation and audio tools.",
-    "access": "Free plan; 10,000 monthly credits; feature limits apply.",
+    "access": "Free plan; 10,000 monthly credits; commercial license requires a paid plan.",
     "url": "https://elevenlabs.io/",
     "type": "Hosted"
   },
@@ -99,7 +99,7 @@
     "name": "Suno",
     "category": "Audio & Video",
     "description": "AI music generation.",
-    "access": "Free; 50 daily credits; downloads and commercial rights are not included.",
+    "access": "Free plan; 50 song credits per day; no monthly downloads or commercial rights.",
     "url": "https://suno.com/",
     "type": "Hosted"
   },
@@ -155,7 +155,7 @@
     "name": "GitHub Copilot",
     "category": "Coding & Developer Tools",
     "description": "AI coding assistance in supported development environments.",
-    "access": "Free plan; monthly usage limits apply.",
+    "access": "Free plan; 2,000 code completions per month plus limited chat and agent usage.",
     "url": "https://github.com/features/copilot/plans",
     "type": "Hosted"
   },
@@ -203,7 +203,7 @@
     "name": "Canva",
     "category": "Image & Design",
     "description": "Visual design platform with AI-assisted features.",
-    "access": "Free plan; AI allowance is limited.",
+    "access": "Free plan; AI usage is limited and allowance varies by tool.",
     "url": "https://www.canva.com/",
     "type": "Hosted"
   },
