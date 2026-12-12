@@ -70,5 +70,10 @@ The current directory is a curated starting point. Do not interpret the presence
 | Google AI Studio | [Official Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing) | Free tier applies to selected models; usage quotas and data-use terms differ from paid tiers. | 2026-12-12 |
 | Hugging Face | [Official pricing](https://huggingface.co/pricing); [Inference Providers billing](https://huggingface.co/docs/inference-providers/main/pricing) | Hub access has free options, but Free accounts have no included monthly inference credits. | 2026-12-12 |
 | OpenRouter | [Official pricing](https://openrouter.ai/pricing) | Free plan lists 25+ free models; paid model inference is billed at provider rates. | 2026-12-12 |
+| Gemini Notebook | [Official plans](https://notebook.google/plans); [official rebrand announcement](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) | Standard plan is available with usage limits and up to 50 sources per notebook; paid Google AI plans raise limits. | 2026-12-12 |
+| Grammarly | [Official plans](https://www.grammarly.com/plans) | Free plan is $0 and includes 100 AI prompts per month; Pro adds advanced writing features. | 2026-12-12 |
+| Microsoft Designer | [Official Microsoft product and plan page](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer) | Microsoft lists a Free plan with monthly credits for AI design features. | 2026-12-12 |
+| LanguageTool | [Official product page](https://languagetool.org/); [Premium page](https://languagetool.org/premium) | Free account and basic grammar checking are available; advanced suggestions are positioned as Premium. | 2026-12-12 |
+| Semantic Scholar | [Official FAQ](https://webflow.semanticscholar.org/faq); [official access notes](https://webflow.semanticscholar.org/about/librarians) | AI-powered academic search is free; access to some full-text papers depends on publisher or institutional access. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
