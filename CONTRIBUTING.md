@@ -32,7 +32,7 @@ If pricing is unclear or changes often, say **"Check current pricing"** rather t
 
 ## Validate your changes
 
-Before opening a pull request, validate the directory data with `node scripts/validate-directory.mjs`. This checks required fields, duplicate names, allowed access types, and secure official URLs. You can also preview the website locally by following [`docs/README.md`](docs/README.md).
+Before opening a pull request, validate the directory data with `node scripts/validate-directory.mjs`. This checks required fields, duplicate names, allowed entry types, and secure official URLs. You can also preview the website locally by following [`docs/README.md`](docs/README.md).
 
 ## Quality standards
 
