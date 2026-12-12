@@ -97,7 +97,7 @@ AI-assisted coding environments, programming agents, and developer workflows.
 - **[OpenCode](https://opencode.ai/)** ([source](https://github.com/anomalyco/opencode)) — Open-source AI coding agent for terminal-based development. _Access:_ MIT; model/provider costs may apply.
 - **[OpenHands](https://openhands.dev/)** ([source](https://github.com/OpenHands/OpenHands)) — Open-source AI-driven development platform with coding agents. _Access:_ MIT; model/provider and hosting costs may apply.
 - **[Cursor](https://cursor.com/)** ([official pricing](https://cursor.com/pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plan names and allowances may change.
-- **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; monthly usage limits apply.
+- **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; 2,000 code completions/month plus limited chat and agent usage.
 - **[Replit](https://replit.com/)** ([pricing](https://replit.com/pricing)) — Browser-based coding, collaboration, and app building. _Access:_ Starter free plan; limits apply.
 
 ## 🎨 Image & Design
@@ -105,7 +105,7 @@ AI-assisted coding environments, programming agents, and developer workflows.
 AI image generation, visual creation, and design tools.
 
 - **[Adobe Firefly](https://firefly.adobe.com/)** ([plans](https://www.adobe.com/products/firefly/plans.html)) — Generative image creation and editing. _Access:_ Free daily generations; limits apply.
-- **[Canva](https://www.canva.com/)** ([pricing](https://www.canva.com/pricing/)) — Visual design platform with AI-assisted features. _Access:_ Free plan; AI allowance is limited.
+- **[Canva](https://www.canva.com/)** ([pricing](https://www.canva.com/pricing/)) — Visual design platform with AI-assisted features. _Access:_ Free plan; AI usage is limited and allowance varies by tool.
 - **[Ideogram](https://ideogram.ai/)** ([available plans](https://docs.ideogram.ai/plans-and-billing/available-plans)) — Image generation with a focus on text rendering. _Access:_ Free credits only for eligible accounts; new accounts may receive none.
 - **[Leonardo AI](https://leonardo.ai/)** ([pricing](https://leonardo.ai/pricing)) — AI image generation and creative tools. _Access:_ Free plan; 150 daily tokens; creations are public by default.
 - **[Microsoft Designer](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer)** — AI-assisted visual and graphic design. _Access:_ Free plan; monthly AI credits apply.
@@ -132,8 +132,8 @@ Writing assistance, grammar feedback, and productivity tools.
 
 Speech recognition, voice generation, and AI-assisted media creation.
 
-- **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; feature and usage limits apply.
-- **[Suno](https://suno.com/)** ([pricing](https://suno.com/pricing)) — AI music generation. _Access:_ Free; 50 daily credits; downloads and commercial rights are not included in the free plan.
+- **[ElevenLabs](https://elevenlabs.io/)** ([pricing](https://elevenlabs.io/pricing)) — AI voice generation and audio tools. _Access:_ Free plan; 10,000 monthly credits; commercial licensing requires a paid plan.
+- **[Suno](https://suno.com/)** ([pricing](https://suno.com/pricing)) — AI music generation. _Access:_ Free plan; 50 song credits/day; no monthly downloads or commercial rights.
 - **[Whisper](https://github.com/openai/whisper)** ([license](https://github.com/openai/whisper/blob/main/LICENSE)) — Open-source speech recognition model. _Access:_ MIT; local compute required.
 
 ## 🧠 Open-Source & Local AI
