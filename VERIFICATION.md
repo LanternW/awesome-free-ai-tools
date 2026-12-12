@@ -48,5 +48,8 @@ The current directory is a curated starting point. Do not interpret the presence
 | Mistral Vibe | [Official product page](https://mistral.ai/products/vibe/) | Provider states that Le Chat is now Vibe; a free plan is available with limited capabilities. | 2026-12-12 |
 | GitHub Copilot | [Official plans and pricing](https://github.com/features/copilot/plans) | A Free plan is listed; monthly completion and AI-usage limits apply. | 2026-12-12 |
 | Ollama | [Official site](https://ollama.com/); [official repository and license](https://github.com/ollama/ollama) | Official repository declares MIT; the license of each downloadable model must be checked separately. | 2026-12-12 |
+| Perplexity | [Official pricing page](https://www.perplexity.ai/enterprise/pricing) | A $0 Free plan is listed; feature and usage limits apply. | 2026-12-12 |
+| Replit | [Official pricing](https://replit.com/pricing); [official plan documentation](https://docs.replit.com/references/platforms/chatgpt) | Replit Starter is identified as a free plan; product and Agent usage limits apply. | 2026-12-12 |
+| ElevenLabs | [Official pricing page](https://elevenlabs.io/pricing) | A $0 Free plan is listed with monthly credits and feature limits. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
