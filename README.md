@@ -70,7 +70,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [ChatGPT](https://chatgpt.com/) ([free plan](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq)) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; tool-specific limits apply |
 | [Claude](https://claude.ai/) ([pricing](https://claude.com/pricing)) | AI assistant for writing, analysis, and coding. | Free plan; usage limits apply |
 | [DeepSeek](https://chat.deepseek.com/) ([official app](https://www.deepseek.com/en/download/)) | AI chat and reasoning assistant. | Free access; availability may vary |
-| [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
+| [Google Gemini](https://gemini.google.com/) ([usage limits](https://support.google.com/gemini/answer/16275805)) | Google's AI assistant for everyday tasks and multimodal help. | Free without a paid AI plan; standard limits apply |
 | [Microsoft Copilot](https://copilot.cloud.microsoft/) ([free access](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365)) | AI assistant integrated with Microsoft's services. | Free access; availability and limits vary |
 | [Mistral Vibe](https://mistral.ai/products/vibe/) | Mistral's AI chat assistant and agent for work and coding, formerly Le Chat. | Free plan; features and limits apply |
 | [Perplexity](https://www.perplexity.ai/) ([pricing](https://www.perplexity.ai/enterprise/pricing)) | Answer engine for web-assisted research. | Free plan; limits apply |
@@ -80,7 +80,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [Aider](https://aider.chat/) ([source](https://github.com/Aider-AI/aider)) | Open-source terminal pair programmer that works with cloud or local language models. | Apache-2.0; model/API costs may apply |
-| [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
+| [Cursor](https://cursor.com/) ([plans](https://cursor.com/docs/models-and-pricing)) | AI coding agent and development environment. | Free plan; limited Agent and Chat use; plans are evolving |
 | [GitHub Copilot](https://github.com/features/copilot/plans) | AI coding assistance in supported development environments. | Free plan; monthly usage limits apply |
 | [Replit](https://replit.com/) ([pricing](https://replit.com/pricing)) | Browser-based coding, collaboration, and app building. | Starter free plan; limits apply |
 
@@ -110,7 +110,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [DeepL Write](https://www.deepl.com/write) ([free terms](https://www.deepl.com/en/terms-of-use?tab=free)) | Writing and phrasing suggestions. | Free; up to 1,500 characters per request; free terms allow content processing |
 | [Grammarly](https://www.grammarly.com/) ([plans](https://www.grammarly.com/plans)) | Writing feedback and proofreading assistance. | Free; 100 AI prompts/month; advanced features paid |
 | [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free account; advanced suggestions require Premium |
-| [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
+| [QuillBot](https://quillbot.com/) ([plans](https://quillbot.com/premium)) | Paraphrasing and writing assistance. | Free; 125-word paraphrasing limit; features restricted |
 
 ## 🎧 Audio & Video
 
@@ -135,7 +135,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [Google AI Studio](https://aistudio.google.com/) ([Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)) | Prototype with Gemini models and developer tools. | Free tier for selected models; quotas and data terms apply |
 | [Hugging Face](https://huggingface.co/) ([pricing](https://huggingface.co/pricing)) | Model hosting, datasets, and machine-learning collaboration. | Free Hub access; hosted inference requires credits |
 | [OpenRouter](https://openrouter.ai/) ([pricing](https://openrouter.ai/pricing)) | Unified API access to multiple AI models. | Free models available; paid model usage is billed |
-| [Replicate](https://replicate.com/) | Run machine-learning models through an API. | Usage-based; check current pricing |
+| [Replicate](https://replicate.com/) ([pricing](https://replicate.com/pricing)) | Run machine-learning models through an API. | Usage-based; pay for model runtime or output |
 
 ## 🏷️ Pricing labels
 
