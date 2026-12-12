@@ -8,6 +8,7 @@ The project is currently in its initial public curation phase. Individual tool p
 
 ### Changed
 
+- Added official free-plan/pricing evidence links for ChatGPT, Microsoft Copilot, Adobe Firefly, and Canva; clarified the limited free allowances.
 - Narrowed link-check exceptions to a documented list of provider endpoints that block automated clients; all other URLs retain strict 200–399 acceptance.
 - Switched Microsoft Copilot to Microsoft's current canonical web address.
 - Added direct official pricing links for selected entries whose free-plan status was checked.
