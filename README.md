@@ -92,7 +92,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [Canva](https://www.canva.com/) ([pricing](https://www.canva.com/pricing/)) | Visual design platform with AI-assisted features. | Free plan; AI allowance is limited |
 | [Ideogram](https://ideogram.ai/) ([plans](https://docs.ideogram.ai/plans-and-billing/available-plans)) | Image generation with a focus on text rendering. | Free credits only for eligible accounts; new accounts may get none |
 | [Leonardo AI](https://leonardo.ai/) ([pricing](https://leonardo.ai/pricing)) | AI image generation and creative tools. | Free plan; 150 daily tokens; creations are public by default |
-| [Microsoft Designer](https://designer.microsoft.com/) | AI-assisted visual and graphic design. | Availability and limits vary |
+| [Microsoft Designer](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer) | AI-assisted visual and graphic design. | Free plan; monthly AI credits apply |
 
 ## 🔬 Research & Learning
 
@@ -100,16 +100,16 @@ The goal is simple: make it easier to discover useful tools, understand what the
 |---|---|---|
 | [Consensus](https://consensus.app/) ([free plan details](https://help.consensus.app/en/articles/10087865-subscription-plans)) | Search and explore research papers. | Free tier; research usage limits apply |
 | [Elicit](https://elicit.com/) ([pricing](https://elicit.com/pricing)) | AI-assisted academic literature discovery and review. | Free Basic plan; agent/report limits apply |
-| [Gemini Notebook](https://notebook.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; usage limits apply |
-| [Semantic Scholar](https://www.semanticscholar.org/) | Search academic papers and research. | Free |
+| [Gemini Notebook](https://notebook.google.com/) ([plans](https://notebook.google/plans)) | Research and note-taking grounded in your supplied sources. | Free standard plan; usage limits apply |
+| [Semantic Scholar](https://www.semanticscholar.org/) ([FAQ](https://webflow.semanticscholar.org/faq)) | Free AI-powered search for academic papers. | Free; some full texts remain publisher-restricted |
 
 ## ✍️ Writing & Productivity
 
 | Tool | What it does | Access |
 |---|---|---|
-| [DeepL Write](https://www.deepl.com/write) ([free terms](https://www.deepl.com/en/terms-of-use?tab=free)) | Writing and phrasing suggestions. | Free; up to 1,500 characters per request; free terms apply |
-| [Grammarly](https://www.grammarly.com/) | Writing feedback and proofreading assistance. | Free plan; some features paid |
-| [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free plan; limits apply |
+| [DeepL Write](https://www.deepl.com/write) ([free terms](https://www.deepl.com/en/terms-of-use?tab=free)) | Writing and phrasing suggestions. | Free; up to 1,500 characters per request; free terms allow content processing |
+| [Grammarly](https://www.grammarly.com/) ([plans](https://www.grammarly.com/plans)) | Writing feedback and proofreading assistance. | Free; 100 AI prompts/month; advanced features paid |
+| [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free account; advanced suggestions require Premium |
 | [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
 
 ## 🎧 Audio & Video
