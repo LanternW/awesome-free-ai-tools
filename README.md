@@ -54,6 +54,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 - [Open-Source & Local AI](#-open-source--local-ai)
 - [AI Model & Developer Platforms](#-ai-model--developer-platforms)
 - [Pricing labels](#-pricing-labels)
+- [Verification policy](VERIFICATION.md)
 - [How to contribute](#-how-to-contribute)
 - [Project standards](#-project-standards)
 - [Roadmap](ROADMAP.md)
@@ -138,7 +139,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 ## 🏷️ Pricing labels
 
-Access labels are editorial snapshots, not guarantees. We distinguish a hosted free tier from open-source software because they are not the same thing.
+Access labels are editorial snapshots, not guarantees. We distinguish a hosted free tier from open-source software because they are not the same thing. Existing entries should be treated as provisional until their official product, pricing, and license details have been checked and recorded. See the [verification policy](VERIFICATION.md).
 
 We use practical labels rather than promising that a service is permanently free:
 
