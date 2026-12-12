@@ -75,5 +75,9 @@ The current directory is a curated starting point. Do not interpret the presence
 | Microsoft Designer | [Official Microsoft product and plan page](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer) | Microsoft lists a Free plan with monthly credits for AI design features. | 2026-12-12 |
 | LanguageTool | [Official product page](https://languagetool.org/); [Premium page](https://languagetool.org/premium) | Free account and basic grammar checking are available; advanced suggestions are positioned as Premium. | 2026-12-12 |
 | Semantic Scholar | [Official FAQ](https://webflow.semanticscholar.org/faq); [official access notes](https://webflow.semanticscholar.org/about/librarians) | AI-powered academic search is free; access to some full-text papers depends on publisher or institutional access. | 2026-12-12 |
+| Google Gemini | [Official Gemini Apps limits](https://support.google.com/gemini/answer/16275805) | Personal accounts without a paid AI plan have standard usage limits; limits and feature availability can change. | 2026-12-12 |
+| Cursor | [Official models and pricing documentation](https://cursor.com/docs/models-and-pricing) | Free plan includes limited Agent and Chat usage; current plans are bundled with the broader Grok/X subscription offering. | 2026-12-12 |
+| QuillBot | [Official Premium page](https://quillbot.com/premium) | Free plan includes paraphrasing up to 125 words, two modes, basic grammar, and limited usage of other features. | 2026-12-12 |
+| Replicate | [Official pricing](https://replicate.com/pricing) | Usage-based billing; model runs are billed by runtime or input/output depending on model. | 2026-12-12 |
 
 These are initial checks, not a claim that the full directory has been audited.
