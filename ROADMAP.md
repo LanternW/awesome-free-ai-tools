@@ -12,7 +12,8 @@ Quality first, Stars will follow. We prefer a smaller, well-described directory 
 - [x] Add issue and pull-request templates.
 - [x] Add automated Markdown and link checks.
 - [x] Establish consistent categories and pricing labels.
-- [ ] Review every existing entry against its official product page and current access terms.
+- [x] Publish an entry-verification policy with source evidence and review cadence.
+- [ ] Review every existing entry against its official product page and current access terms; record dated evidence as each entry is checked.
 - [ ] Review GitHub Actions results and fix any remaining failures.
 
 ## Phase 2 — Better discovery
