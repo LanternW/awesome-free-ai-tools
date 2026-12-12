@@ -176,6 +176,7 @@ This project uses a lightweight, transparent contribution process:
 - [Security policy](SECURITY.md) explains how to report repository vulnerabilities.
 - [Code of Conduct](CODE_OF_CONDUCT.md) sets expectations for a welcoming community.
 - GitHub Actions checks Markdown formatting and scans Markdown links on pull requests and scheduled runs.
+- Dependabot checks GitHub Actions dependencies weekly and can propose version updates.
 
 Automated checks are a safety net, not a guarantee. A passing link check does not verify a tool's quality, pricing, privacy practices, or long-term availability. Human review remains essential.
 
