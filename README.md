@@ -34,6 +34,8 @@ The goal is simple: make it easier to discover useful tools, understand what the
 - **Honest pricing labels:** free plans often have limits; we do not call them unlimited.
 - **Community maintained:** corrections and well-described suggestions are welcome.
 - **Respectful and safe:** follow each service's terms, privacy policy, and license.
+- **Transparent maintenance:** use community review and automated checks to catch broken links and inconsistent documentation.
+- **No paid placement:** listings are editorial, not endorsements or sponsored rankings.
 
 ## 📚 Contents
 
@@ -47,6 +49,8 @@ The goal is simple: make it easier to discover useful tools, understand what the
 - [AI Model & Developer Platforms](#-ai-model--developer-platforms)
 - [Pricing labels](#-pricing-labels)
 - [How to contribute](#-how-to-contribute)
+- [Project standards](#-project-standards)
+- [Support and security](#-support-and-security)
 - [Disclaimer](#-disclaimer)
 
 ## 🤖 AI Assistants & Chatbots
@@ -149,6 +153,23 @@ A good submission includes:
 5. A quick check that the entry is not already listed.
 
 Please do not submit misleading claims, duplicate entries, affiliate links, or tools that are unrelated to AI.
+
+## 🧭 Project standards
+
+This project uses a lightweight, transparent contribution process:
+
+- [Governance](GOVERNANCE.md) explains maintainer roles and editorial decisions.
+- [Security policy](SECURITY.md) explains how to report repository vulnerabilities.
+- [Code of Conduct](CODE_OF_CONDUCT.md) sets expectations for a welcoming community.
+- GitHub Actions checks Markdown formatting and scans Markdown links on pull requests and scheduled runs.
+
+Automated checks are a safety net, not a guarantee. A passing link check does not verify a tool's quality, pricing, privacy practices, or long-term availability. Human review remains essential.
+
+## 🆘 Support and security
+
+- For contribution questions and incorrect entries, see [SUPPORT.md](SUPPORT.md).
+- For security concerns affecting this repository, follow [SECURITY.md](SECURITY.md). Do not post sensitive vulnerability details in public issues.
+- For product support, contact the third-party provider directly.
 
 ## ⭐ Support the project
 
