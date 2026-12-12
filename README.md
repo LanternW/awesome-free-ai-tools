@@ -73,7 +73,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
 | [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
 | [Mistral Vibe](https://mistral.ai/products/vibe/) | Mistral's AI chat assistant and agent for work and coding, formerly Le Chat. | Free plan; features and limits apply |
-| [Perplexity](https://www.perplexity.ai/) | Answer engine for web-assisted research. | Free plan; limits apply |
+| [Perplexity](https://www.perplexity.ai/) ([pricing](https://www.perplexity.ai/enterprise/pricing)) | Answer engine for web-assisted research. | Free plan; limits apply |
 
 ## 💻 Coding & Developer Tools
 
@@ -82,7 +82,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | [Aider](https://aider.chat/) ([source](https://github.com/Aider-AI/aider)) | Open-source terminal pair programmer that works with cloud or local language models. | Apache-2.0; model/API costs may apply |
 | [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
 | [GitHub Copilot](https://github.com/features/copilot/plans) | AI coding assistance in supported development environments. | Free plan; monthly usage limits apply |
-| [Replit](https://replit.com/) | Browser-based coding, collaboration, and app building. | Free tier; limits apply |
+| [Replit](https://replit.com/) ([pricing](https://replit.com/pricing)) | Browser-based coding, collaboration, and app building. | Starter free plan; limits apply |
 
 ## 🎨 Image & Design
 
@@ -116,7 +116,7 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [ElevenLabs](https://elevenlabs.io/) | AI voice generation and audio tools. | Free tier; limits apply |
+| [ElevenLabs](https://elevenlabs.io/) ([pricing](https://elevenlabs.io/pricing)) | AI voice generation and audio tools. | Free tier; monthly credits and feature limits apply |
 | [Suno](https://suno.com/) | AI music generation. | Free tier; terms and limits apply |
 | [Whisper](https://github.com/openai/whisper) | Open-source speech recognition model. | Open source; local compute required |
 
