@@ -2,7 +2,6 @@
 name: Report an incorrect entry or broken link
 about: Report outdated pricing, a broken URL, or inaccurate information
 title: "[Correction] "
-labels: ["correction"]
 assignees: []
 ---
 
