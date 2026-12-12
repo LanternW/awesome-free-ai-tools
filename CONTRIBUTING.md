@@ -17,7 +17,7 @@ Thanks for helping improve **Awesome Free AI Tools**! We welcome accurate, usefu
 1. Fork this repository.
 2. Edit `README.md` and add the entry to the most relevant category.
 3. Keep the table format: `| [Tool](OFFICIAL_URL) | Short factual description. | Access label |`.
-4. Keep entries alphabetically ordered by tool name within each category.
+4. Keep entries alphabetically ordered by tool name within each category. Avoid duplicate listings across categories; choose the single best-fit category.
 5. Open a pull request explaining what you added and how you checked it.
 
 ## Access labels
