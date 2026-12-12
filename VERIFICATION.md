@@ -46,15 +46,15 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 |---|---|---|---|
 | Aider | [Official product site](https://aider.chat/); [official GitHub repository and license](https://github.com/Aider-AI/aider) | Terminal-based AI pair programmer; repository declares Apache-2.0. Model-provider/API charges may apply depending on the selected model. | 2026-12-12 |
 | Mistral Vibe | [Official product page](https://mistral.ai/products/vibe/) | Provider states that Le Chat is now Vibe; a free plan is available with limited capabilities. | 2026-12-12 |
-| GitHub Copilot | [Official plans and pricing](https://github.com/features/copilot/plans) | A Free plan is listed; monthly completion and AI-usage limits apply. | 2026-12-12 |
+| GitHub Copilot | [Official plans and pricing](https://github.com/features/copilot/plans) | Free plan lists 2,000 code completions per month; chat and agent usage are limited. | 2026-12-13 |
 | Ollama | [Official site](https://ollama.com/); [official repository and license](https://github.com/ollama/ollama) | Official repository declares MIT; the license of each downloadable model must be checked separately. | 2026-12-12 |
 | Perplexity | [Official pricing page](https://www.perplexity.ai/enterprise/pricing) | A $0 Free plan is listed; feature and usage limits apply. | 2026-12-12 |
 | Replit | [Official pricing](https://replit.com/pricing); [official plan documentation](https://docs.replit.com/features/platforms/chatgpt) | Replit Starter is identified as a free plan; product and Agent usage limits apply. | 2026-12-12 |
-| ElevenLabs | [Official pricing page](https://elevenlabs.io/pricing) | A $0 Free plan is listed with 10,000 monthly credits; feature and commercial-use restrictions apply. | 2026-12-12 |
+| ElevenLabs | [Official pricing page](https://elevenlabs.io/pricing) | Free plan lists 10,000 monthly credits; commercial license is listed with the paid Starter plan, not Free. | 2026-12-13 |
 | ChatGPT | [Official Free Tier FAQ](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) | Free access is available; tools such as uploads and image creation have separate usage limits. | 2026-12-12 |
 | Microsoft Copilot | [Official Microsoft support page](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365) | Microsoft describes a free version; features and availability vary by region and account. | 2026-12-12 |
 | Adobe Firefly | [Official plans page](https://www.adobe.com/products/firefly/plans.html) | Firefly Free includes limited daily generations; paid plans have larger allowances. | 2026-12-12 |
-| Canva | [Official pricing page](https://www.canva.com/pricing/) | Free plan is available; AI usage allowance is limited. | 2026-12-12 |
+| Canva | [Official pricing page](https://www.canva.com/pricing/) | Free plan is available; AI allowance is limited and usage differs by tool and plan. | 2026-12-13 |
 | DeepSeek | [Official app page](https://www.deepseek.com/en/download/); [official announcement](https://api-docs.deepseek.com/news/news250115/) | Official sources describe the assistant app as free to use. Availability and current limits should be checked in-product. | 2026-12-12 |
 | Ideogram | [Official plan documentation](https://docs.ideogram.ai/plans-and-billing/available-plans) | New accounts start with zero free credits; some pre-existing eligible accounts receive weekly credits. Do not present this as a generally available free plan. | 2026-12-12 |
 | Leonardo AI | [Official pricing](https://leonardo.ai/pricing) | Free plan lists 150 daily fast tokens; free creations are public by default. | 2026-12-12 |
@@ -62,7 +62,7 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 | Consensus | [Official subscription-plan help page](https://help.consensus.app/en/articles/10087865-subscription-plans) | Free tier is $0 with limited research-agent, search, extraction, and API/MCP usage. | 2026-12-12 |
 | Elicit | [Official pricing](https://elicit.com/pricing) | Basic plan is free; research-agent and report usage is limited. | 2026-12-12 |
 | DeepL Write | [Official free terms](https://www.deepl.com/en/terms-of-use?tab=free); [character limits](https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write) | Free website use is available up to 1,500 characters per request; free terms allow submitted content to be processed to improve services. | 2026-12-12 |
-| Suno | [Official pricing](https://suno.com/pricing) | Free plan lists 50 song credits per day; downloads and commercial rights are not included. | 2026-12-12 |
+| Suno | [Official pricing](https://suno.com/pricing); [download policy](https://help.suno.com/en/articles/13876865) | Free plan lists 50 song credits per day, no monthly song downloads, and no commercial rights. A separate trial-download policy may apply to some free users; it does not grant commercial rights. | 2026-12-13 |
 | LM Studio | [Official pricing and terms](https://lmstudio.ai/pricing) | Free plan includes local model running; local compute remains the user's responsibility. | 2026-12-12 |
 | Whisper | [Official repository license](https://github.com/openai/whisper/blob/main/LICENSE) | Repository license is MIT. | 2026-12-12 |
 | Stable Diffusion | [Official CompVis repository and model license](https://github.com/CompVis/stable-diffusion) | The model weights use CreativeML OpenRAIL-M with specific use-based restrictions. | 2026-12-12 |
@@ -75,7 +75,7 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 | LanguageTool | [Official product page](https://languagetool.org/); [Premium page](https://languagetool.org/premium) | Free account and basic grammar checking are available; advanced suggestions are positioned as Premium. | 2026-12-12 |
 | Semantic Scholar | [Official FAQ](https://webflow.semanticscholar.org/faq); [official access notes](https://webflow.semanticscholar.org/about/librarians) | AI-powered academic search is free; access to some full-text papers depends on publisher or institutional access. | 2026-12-12 |
 | Google Gemini | [Official Gemini Apps limits](https://support.google.com/gemini/answer/16275805) | Personal accounts without a paid AI plan have standard usage limits; limits and feature availability can change. | 2026-12-12 |
-| Cursor | [Official models and pricing documentation](https://docs.grok.com/build/agents-window/models-and-pricing) | Free plan includes limited Agent and Chat usage; current plans are bundled with the broader Grok/X subscription offering. | 2026-12-12 |
+| Cursor | [Official pricing](https://cursor.com/pricing) | Free plan includes limited Agent and Chat requests. Paid plan and model availability can change. | 2026-12-13 |
 | QuillBot | [Official Premium page](https://quillbot.com/premium) | Free plan includes paraphrasing up to 125 words, two modes, basic grammar, and limited usage of other features. | 2026-12-12 |
 | Replicate | [Official pricing](https://replicate.com/pricing) | Usage-based billing; model runs are billed by runtime or input/output depending on model. | 2026-12-12 |
 | Cline | [Official source repository](https://github.com/cline/cline) | Repository declares Apache-2.0. Model/provider costs may apply. | 2026-12-12 |
@@ -85,4 +85,4 @@ The initial 34 README entries have dated source checks recorded below. Six codin
 | OpenCode | [Official source repository](https://github.com/anomalyco/opencode) | Repository declares MIT. Model/provider costs may apply. | 2026-12-12 |
 | OpenHands | [Official source repository](https://github.com/OpenHands/OpenHands) | Repository declares MIT. Model/provider and hosting costs may apply. | 2026-12-12 |
 
-All 40 current README entries have an initial dated check recorded above. The six coding-agent additions have source and license checks; pricing and hosted model access may still vary. These are point-in-time snapshots, not permanent guarantees; re-check the official sources at least every 90 days.
+The initial 34 entries have dated source checks recorded above. The six coding-agent additions have source and license checks, but their pricing and hosted model access have not all been independently verified. The claims below were rechecked against official provider pages on 2026-12-13; these are point-in-time snapshots, not permanent guarantees. Re-check official sources at least every 90 days.
