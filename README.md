@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Discover. Compare. Create.</strong><br />
-  A curated, community-curated directory of useful AI tools, free tiers, and open-source alternatives.
+  A community-curated directory of useful AI tools, free tiers, and open-source alternatives.
 </p>
 
 <p align="center">
