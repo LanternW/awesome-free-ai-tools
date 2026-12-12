@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/link-check.yml"><img src="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/link-check.yml/badge.svg" alt="Link check" /></a>
+  <a href="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/markdown-lint.yml"><img src="https://github.com/mhsupto7860/awesome-free-ai-tools/actions/workflows/markdown-lint.yml/badge.svg" alt="Markdown lint" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/mhsupto7860/awesome-free-ai-tools" alt="License" /></a>
+</p>
+
+<p align="center">
   <a href="#-ai-assistants--chatbots">AI Assistants</a> ·
   <a href="#-coding--developer-tools">Coding</a> ·
   <a href="#-image--design">Image & Design</a> ·
@@ -58,22 +64,21 @@ The goal is simple: make it easier to discover useful tools, understand what the
 | Tool | What it does | Access |
 |---|---|---|
 | [ChatGPT](https://chatgpt.com/) | General-purpose AI assistant for writing, learning, and problem-solving. | Free plan; limits apply |
-| [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
 | [Claude](https://claude.ai/) | AI assistant for writing, analysis, and coding. | Free plan; limits apply |
-| [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
-| [Perplexity](https://www.perplexity.ai/) | Answer engine for web-assisted research. | Free plan; limits apply |
 | [DeepSeek](https://chat.deepseek.com/) | AI chat and reasoning assistant. | Free access; availability may vary |
+| [Google Gemini](https://gemini.google.com/) | Google's AI assistant for everyday tasks and multimodal help. | Free access; limits apply |
+| [Microsoft Copilot](https://copilot.microsoft.com/) | AI assistant integrated with Microsoft's services. | Free access; features vary |
 | [Mistral Le Chat](https://chat.mistral.ai/) | Conversational assistant from Mistral AI. | Free access; limits apply |
+| [Perplexity](https://www.perplexity.ai/) | Answer engine for web-assisted research. | Free plan; limits apply |
 
 ## 💻 Coding & Developer Tools
 
 | Tool | What it does | Access |
 |---|---|---|
-| [GitHub Copilot](https://github.com/features/copilot) | AI coding assistance in supported development environments. | Free tier; limits apply |
 | [Cursor](https://cursor.com/) | Code editor with AI-assisted development features. | Free tier; limits apply |
-| [Windsurf](https://windsurf.com/) | AI-powered development environment. | Free tier; limits apply |
+| [GitHub Copilot](https://github.com/features/copilot) | AI coding assistance in supported development environments. | Free tier; limits apply |
 | [Replit](https://replit.com/) | Browser-based coding, collaboration, and app building. | Free tier; limits apply |
-| [Google AI Studio](https://aistudio.google.com/) | Experiment with Google's generative AI models. | Free tier; quotas and terms apply |
+| [Windsurf](https://windsurf.com/) | AI-powered development environment. | Free tier; limits apply |
 
 ## 🎨 Image & Design
 
@@ -81,27 +86,27 @@ The goal is simple: make it easier to discover useful tools, understand what the
 |---|---|---|
 | [Adobe Firefly](https://firefly.adobe.com/) | Generative image creation and editing tools. | Free credits; limits apply |
 | [Canva](https://www.canva.com/) | Visual design platform with AI-assisted features. | Free plan; some features paid |
-| [Leonardo AI](https://leonardo.ai/) | AI image generation and creative tools. | Free tier; limits apply |
 | [Ideogram](https://ideogram.ai/) | Image generation with a focus on text rendering. | Free tier; limits apply |
+| [Leonardo AI](https://leonardo.ai/) | AI image generation and creative tools. | Free tier; limits apply |
 | [Microsoft Designer](https://designer.microsoft.com/) | AI-assisted visual and graphic design. | Availability and limits vary |
 
 ## 🔬 Research & Learning
 
 | Tool | What it does | Access |
 |---|---|---|
-| [NotebookLM](https://notebooklm.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; limits apply |
-| [Elicit](https://elicit.com/) | AI-assisted academic literature discovery and review. | Free tier; limits apply |
 | [Consensus](https://consensus.app/) | Search and explore research papers. | Free tier; limits apply |
+| [Elicit](https://elicit.com/) | AI-assisted academic literature discovery and review. | Free tier; limits apply |
+| [NotebookLM](https://notebooklm.google.com/) | Research and note-taking grounded in your supplied sources. | Free access; limits apply |
 | [Semantic Scholar](https://www.semanticscholar.org/) | Search academic papers and research. | Free |
 
 ## ✍️ Writing & Productivity
 
 | Tool | What it does | Access |
 |---|---|---|
-| [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free plan; limits apply |
-| [Grammarly](https://www.grammarly.com/) | Writing feedback and proofreading assistance. | Free plan; some features paid |
-| [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
 | [DeepL Write](https://www.deepl.com/write) | Writing and phrasing suggestions. | Free access; limits may apply |
+| [Grammarly](https://www.grammarly.com/) | Writing feedback and proofreading assistance. | Free plan; some features paid |
+| [LanguageTool](https://languagetool.org/) | Grammar, spelling, and style checking. | Free plan; limits apply |
+| [QuillBot](https://quillbot.com/) | Paraphrasing and writing assistance. | Free plan; limits apply |
 
 ## 🎧 Audio & Video
 
@@ -115,21 +120,22 @@ The goal is simple: make it easier to discover useful tools, understand what the
 
 | Tool | What it does | Access |
 |---|---|---|
-| [Ollama](https://ollama.com/) | Run supported language models locally. | Open source |
-| [Hugging Face](https://huggingface.co/) | Discover and share models, datasets, and demos. | Free tier; some paid services |
 | [LM Studio](https://lmstudio.ai/) | Discover and run local LLMs. | Free for personal use; check current terms |
+| [Ollama](https://ollama.com/) | Run supported language models locally. | Open source |
 | [Stable Diffusion](https://github.com/CompVis/stable-diffusion) | Open model code for text-to-image generation. | License-dependent |
 
 ## 🛠️ AI Model & Developer Platforms
 
 | Platform | What it does | Access |
 |---|---|---|
-| [Hugging Face](https://huggingface.co/) | Model hosting, datasets, and machine-learning collaboration. | Free tier; limits apply |
 | [Google AI Studio](https://aistudio.google.com/) | Prototype with Gemini models and developer tools. | Free tier; quotas apply |
+| [Hugging Face](https://huggingface.co/) | Model hosting, datasets, and machine-learning collaboration. | Free tier; limits apply |
 | [OpenRouter](https://openrouter.ai/) | Unified API access to multiple AI models. | Some free models; usage varies |
 | [Replicate](https://replicate.com/) | Run machine-learning models through an API. | Usage-based; check current pricing |
 
 ## 🏷️ Pricing labels
+
+Access labels are editorial snapshots, not guarantees. We distinguish a hosted free tier from open-source software because they are not the same thing.
 
 We use practical labels rather than promising that a service is permanently free:
 
@@ -176,6 +182,8 @@ Automated checks are a safety net, not a guarantee. A passing link check does no
 If this directory saves you time, consider starring the repository, sharing it with others, or contributing a verified tool.
 
 A star is appreciated, but accuracy and usefulness come first.
+
+Found an outdated entry? Please [open a correction issue](https://github.com/mhsupto7860/awesome-free-ai-tools/issues/new?template=report-a-problem.md).
 
 ## ⚠️ Disclaimer
 
