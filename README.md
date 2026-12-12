@@ -90,6 +90,12 @@ Tools for general-purpose chat, reasoning, research, and everyday assistance.
 AI-assisted coding environments, programming agents, and developer workflows.
 
 - **[Aider](https://aider.chat/)** ([source](https://github.com/Aider-AI/aider)) — Open-source terminal pair programmer for cloud or local models. _Access:_ Apache-2.0; model/API costs may apply.
+- **[Cline](https://cline.bot/)** ([source](https://github.com/cline/cline)) — Open-source coding agent available as an IDE extension, CLI assistant, and SDK. _Access:_ Apache-2.0; model/provider costs may apply.
+- **[Codex CLI](https://openai.com/codex/)** ([source](https://github.com/openai/codex)) — Open-source terminal coding agent for software engineering tasks. _Access:_ Apache-2.0; model access requires an eligible plan or API billing.
+- **[Gemini CLI](https://github.com/google-gemini/gemini-cli)** — Open-source terminal AI agent for coding and developer workflows. _Access:_ Apache-2.0; Gemini access and quotas depend on the selected sign-in or API route.
+- **[Goose](https://block.github.io/goose/)** ([source](https://github.com/aaif-goose/goose)) — Extensible open-source AI agent that can install, execute, edit, and test with LLMs. _Access:_ Apache-2.0; model/provider costs may apply.
+- **[OpenCode](https://opencode.ai/)** ([source](https://github.com/anomalyco/opencode)) — Open-source AI coding agent for terminal-based development. _Access:_ MIT; model/provider costs may apply.
+- **[OpenHands](https://openhands.dev/)** ([source](https://github.com/OpenHands/OpenHands)) — Open-source AI-driven development platform with coding agents. _Access:_ MIT; model/provider and hosting costs may apply.
 - **[Cursor](https://cursor.com/)** ([plans and model information](https://docs.grok.com/build/agents-window/models-and-pricing)) — AI coding agent and development environment. _Access:_ Free plan with limited Agent and Chat use; plans are evolving.
 - **[GitHub Copilot](https://github.com/features/copilot/plans)** — AI coding assistance in supported development environments. _Access:_ Free plan; monthly usage limits apply.
 - **[Replit](https://replit.com/)** ([pricing](https://replit.com/pricing)) — Browser-based coding, collaboration, and app building. _Access:_ Starter free plan; limits apply.
