@@ -256,6 +256,14 @@
     "type": "Hosted"
   },
   {
+    "name": "SpokesX Video Tools",
+    "category": "Image & Design",
+    "description": "Browser-local 9:16/16:9 video safe-zone overlays, storyboard & shot list planner, WebVTT/SRT caption checker, ad ROAS calculator, and 8-locale script expansion calculator.",
+    "access": "Free; 11 client-side tools with no login or upload (AI video rendering in SpokesX Marketing Studio requires a paid plan).",
+    "url": "https://www.spokesx.com/tools",
+    "type": "Hosted"
+  },
+  {
     "name": "Jan",
     "category": "Open-Source & Local AI",
     "description": "Open-source desktop AI assistant for running language models locally or connecting cloud providers.",

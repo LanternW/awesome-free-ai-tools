@@ -111,6 +111,7 @@ AI image generation, visual creation, and design tools.
 - **[Leonardo AI](https://leonardo.ai/)** ([pricing](https://leonardo.ai/pricing)) — AI image generation and creative tools. _Access:_ Free plan; 150 daily tokens; creations are public by default.
 - **[Microsoft Designer](https://www.microsoft.com/en-us/microsoft-365/microsoft-designer)** — AI-assisted visual and graphic design. _Access:_ Free plan; monthly AI credits apply.
 - **[Playground AI](https://playground.com/)** ([pricing](https://playgroundai.com/design/pricing)) — AI image generation and editing with design tools. _Access:_ Free plan; 5 Playground v3 images per rolling 3-hour window and 6 monthly credits shared across tools.
+- **[SpokesX Video Tools](https://www.spokesx.com/tools)** ([studio pricing](https://www.spokesx.com/pricing)) — Browser-local 9:16/16:9 video safe-zone overlays, storyboard & shot list planner, WebVTT/SRT caption checker, ad ROAS calculator, and 8-locale script expansion calculator. _Access:_ Free; 11 client-side tools with no login or upload (AI video rendering in SpokesX Marketing Studio requires a paid plan).
 
 ## 🔬 Research & Learning
 
